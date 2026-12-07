@@ -150,7 +150,7 @@ async function run() {
       await page.waitForSelector('[data-nav="pclass"]');
       check(page.url().includes('/partners/e2e-partner'), 'partner page URL');
       const label = await page.locator('.plabel').first().innerText();
-      check(lang === 'en' ? label.includes('from YouTube, needs internet') : label.includes('DRAFT – needs reviewer approval'), `label (${lang})`);
+      check(lang === 'en' ? label.includes('from YouTube, needs internet') : label.includes('ពី YouTube · ត្រូវការអ៊ីនធឺណិត'), `label (${lang})`);
       await noScroll('partner page');
       // focus visible on the class card (keyboard)
       await page.focus('[data-nav="pclass"]');
@@ -184,7 +184,7 @@ async function run() {
       const helpers = await page.evaluate(() => [...document.querySelectorAll('script[data-kp-embed-helper]')].map((s) => s.getAttribute('src')));
       check(helpers.length === 1 && helpers[0] === 'https://killerplayer.com/watch/embed.js', `helper script once (${helpers.length})`);
       check(outside.every((u) => u.startsWith('https://killerplayer.com/')), `only KillerPlayer requested (${outside.filter((u) => !u.startsWith('https://killerplayer.com/')).length} other)`);
-      check((await page.locator('[data-pstatus]').innerText()).includes(lang === 'en' ? 'Started' : 'DRAFT'), 'started shown after the tap');
+      check((await page.locator('[data-pstatus]').innerText()).includes(lang === 'en' ? 'Started' : 'បានចាប់ផ្តើមរួច'), 'started shown after the tap');
       check((await page.getAttribute('[data-pdone]', 'aria-pressed')) === 'false', 'mark class done: not pressed');
       await page.fill('form[data-form="course-filter"] input[name="f"]', '7');
       await page.waitForFunction(() => [...document.querySelectorAll('.les li')].filter((li) => !li.hidden).length === 2);
