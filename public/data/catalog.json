@@ -899,6 +899,7 @@
         "sem-chanthy"
       ],
       "course_ids": [
+        "yt-pl-PLA2Y9KGNoDzb9hOHny6mzuz5W5qBCg7vG",
         "yt-pl-PLA2Y9KGNoDzZB5XYJinpkzoKFCdO_He3F",
         "yt-pl-PLA2Y9KGNoDzbd-Ki0oDY6kLaHJ_W8S0R2"
       ]
@@ -980,6 +981,17 @@
         "sor-ratha"
       ],
       "lesson_count": 29,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLA2Y9KGNoDzb9hOHny6mzuz5W5qBCg7vG",
+      "kind": "partner",
+      "partner_slug": "wat-khmer-arizona",
+      "title": "សិក្សាព្រះត្រៃបិដក ឆ្នាំទី៣៧ វត្តសំពៅមាស",
+      "teacher_slugs": [
+        "sem-chanthy"
+      ],
+      "lesson_count": 62,
       "teaching_points": []
     },
     {
