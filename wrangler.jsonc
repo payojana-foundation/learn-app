@@ -12,6 +12,7 @@
     "not_found_handling": "single-page-application"
   },
   "observability": { "enabled": true },
+  "previews": {},
   // No workers.dev address: the public address is the custom domain only.
   "workers_dev": false,
   // Custom domain, attached by the deploy (DNS planned with the DNS chat).
