@@ -104,14 +104,14 @@ export const STRINGS = {
   },
   // Bulk 10 partner classes (YouTube). en from docs/specs/kiro-bulk-10-partner-courses.md where
   // given; every km here is the placeholder "DRAFT – needs reviewer approval" (no Khmer invented).
-  PARTNERS: { km: 'DRAFT – needs reviewer approval', en: 'Partners' },
+  PARTNERS: { km: 'ថ្នាក់ពីដៃគូ', en: 'Partners' },
   PARTNER_CLASSES: { km: 'DRAFT – needs reviewer approval', en: 'Partner classes' },
-  PARTNER_LABEL: { km: 'DRAFT – needs reviewer approval', en: 'from YouTube, needs internet' },
-  PARTNER_PLAY: { km: 'DRAFT – needs reviewer approval', en: 'Play the class' },
-  PARTNER_STARTED: { km: 'DRAFT – needs reviewer approval', en: 'Started' },
-  PARTNER_MARK_DONE: { km: 'DRAFT – needs reviewer approval', en: 'Mark class done' },
-  PARTNER_IS_DONE: { km: 'DRAFT – needs reviewer approval', en: 'Class done' },
-  PARTNER_RETIRED: { km: 'DRAFT – needs reviewer approval', en: 'No longer available' },
+  PARTNER_LABEL: { km: 'ពី YouTube · ត្រូវការអ៊ីនធឺណិត', en: 'from YouTube, needs internet' },
+  PARTNER_PLAY: { km: 'ចាក់ស្តាប់', en: 'Play the class' },
+  PARTNER_STARTED: { km: 'បានចាប់ផ្តើមរួច', en: 'Started' },
+  PARTNER_MARK_DONE: { km: 'សម្គាល់ថាបានរៀនរួច', en: 'Mark class done' },
+  PARTNER_IS_DONE: { km: 'ថ្នាក់រៀនរួច', en: 'Class done' },
+  PARTNER_RETIRED: { km: 'មិនមានមេរៀននេះទៀតទេ', en: 'No longer available' },
   // PART C (19 Nov): the bio disclosure button; Khmer copied from the coordinator's prompt.
   BIO_MONK: { km: 'ជីវប្រវត្តិលោកម្ចាស់គ្រូ', en: 'About the teacher' },
   BIO_LAY: { km: 'ជីវប្រវត្តិអ្នកគ្រូ', en: 'About the teacher' },
