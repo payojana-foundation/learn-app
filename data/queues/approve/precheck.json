@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "rules": {
     "min_s": 300,
     "max_s": 14400,
