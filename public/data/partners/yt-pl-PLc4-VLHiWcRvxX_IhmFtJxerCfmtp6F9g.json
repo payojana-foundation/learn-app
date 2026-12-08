@@ -1,0 +1,73 @@
+{
+  "id": "yt-pl-PLc4-VLHiWcRvxX_IhmFtJxerCfmtp6F9g",
+  "kind": "partner",
+  "partner_slug": "abhidhamma-daily-life",
+  "title": "មេរៀនបរាភវសូត្រ (២០២០)",
+  "teacher_slugs": [
+    "yon-yi"
+  ],
+  "playlist_uuid": "c5ccb354-cb09-492a-b84f-e044c10fda95",
+  "teaching_points": [],
+  "lessons": [
+    {
+      "id": "yt-MVDXJMMegs4",
+      "num": 1,
+      "title": "1A បរាភវសូត្រគាថាទី១ (2/04/2020)",
+      "duration_s": 7253
+    },
+    {
+      "id": "yt-Xfp5bg4YMuw",
+      "num": 2,
+      "title": "1B អ្នកចូលចិត្តធម៌និងអ្នកស្អប់ បរាភវសូត្រភាគ ២ (10/02/2020)",
+      "duration_s": 7228
+    },
+    {
+      "id": "yt-hZ8CvdMbheM",
+      "num": 3,
+      "title": "2B សប្បុរសលោកស្គាល់ប្រយោជន៍ ៣ប្រការ បរាភវសូត្រ (19/04/2020)",
+      "duration_s": 7189
+    },
+    {
+      "id": "yt-i0QIeOeyvXw",
+      "num": 4,
+      "title": "2A តើសប្បុរសជានរណា? សំគាល់ដូចម្តេច? (24/04/2020)",
+      "duration_s": 7164
+    },
+    {
+      "id": "yt-gwO2dvmKOy8",
+      "num": 6,
+      "title": "3A អ្នកដេកច្រើន និងអ្នកនិយាយច្រើននាំឱ្យវិនាស (01/05/2020)",
+      "duration_s": 7211
+    },
+    {
+      "id": "yt-HPaOnTaX3FY",
+      "num": 7,
+      "title": "4A អ្នកមិនខ្មីឃ្មាត និងអ្នកខ្ជិលច្រអូស និងវិធីសាស្រ្តលះបង់ការខ្ជិល (08/05/2020)",
+      "duration_s": 7172
+    },
+    {
+      "id": "yt-bDldLlLOsOQ",
+      "num": 8,
+      "title": "4B ខឹងច្រើននាំវិនាស និងអ្នកមានទ្រព្យមិនមិនចិញ្ចឹមាតាបិតា (15/05/2020)",
+      "duration_s": 7164
+    },
+    {
+      "id": "yt-Qo-DSTVY60c",
+      "num": 10,
+      "title": "5A សុខរបស់គ្រហស្ថនិងបព្វជិត By Yon Yi",
+      "duration_s": 5385
+    },
+    {
+      "id": "yt-l1mUqVS0ue4",
+      "num": 11,
+      "title": "6A មានទ្រព្យសម្បត្តិច្រើនហើយមើលងាយញាតិសន្តាននាំឱ្យវិនាស By Yon Yi",
+      "duration_s": 7124
+    },
+    {
+      "id": "yt-bqCdJvv2jOc",
+      "num": 12,
+      "title": "6B ទោសនៃការផឹកសុរា ដោយភិក្ខុអគ្គចិត្តោ យ៉ុន យី",
+      "duration_s": 6655
+    }
+  ]
+}

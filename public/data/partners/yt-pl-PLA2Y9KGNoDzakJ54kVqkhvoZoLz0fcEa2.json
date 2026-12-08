@@ -1,0 +1,145 @@
+{
+  "id": "yt-pl-PLA2Y9KGNoDzakJ54kVqkhvoZoLz0fcEa2",
+  "kind": "partner",
+  "partner_slug": "wat-khmer-arizona",
+  "title": "គម្ពីរព្រះសូត្រ",
+  "teacher_slugs": [
+    "sem-chanthy"
+  ],
+  "playlist_uuid": "2da320e9-827d-4726-b129-682565e8b2e9",
+  "teaching_points": [],
+  "lessons": [
+    {
+      "id": "yt-mJRjNIrRAIs",
+      "num": 1,
+      "title": "22/សុត្តន្តបិដក​ ទីឃនិកាយ​ តតិយភាគ១៦(ព្រះវិបស្សីពោធិសត្វ) Ven.Sem  Chanthy",
+      "duration_s": 3445
+    },
+    {
+      "id": "yt-9yixDpjJVqY",
+      "num": 2,
+      "title": "21/សុត្តន្តបិដក​ ទីឃនិកាយ​ តតិយភាគ១៦(មហាបរិនិព្វានសូត្រ)Ven.Sem  Chanthy",
+      "duration_s": 3591
+    },
+    {
+      "id": "yt-JHqfWlfTM1c",
+      "num": 3,
+      "title": "20/សុត្តន្តបិដក​ ទីឃនិកាយ​ ភាគ១៥(តេវិជ្ជសូត្រ)Ven.Sem  Chanthy",
+      "duration_s": 4312
+    },
+    {
+      "id": "yt-zXPFsEjSLRE",
+      "num": 4,
+      "title": "19/សុត្តន្តបិដក​ ទីឃនិកាយ​ ភាគ១៥(កេវដ្ដសូត្រ)Ven.Sem  Chanthy",
+      "duration_s": 3565
+    },
+    {
+      "id": "yt-Z0R651zzK1o",
+      "num": 5,
+      "title": "18/សុត្តន្តបិដក​ ទីឃនិកាយ​ ភាគ១៥(សុភសូត្រ)Ven.Sem  Chanthy",
+      "duration_s": 4530
+    },
+    {
+      "id": "yt-BwR-dM7r2SM",
+      "num": 6,
+      "title": "17/សុត្តន្តបិដក​ ទីឃនិកាយ​ ភាគ១៥(បោដ្ឋបាទសូត្រ/ការបានអត្តភាពបីប្រការ)Ven.Sem  Chanthy",
+      "duration_s": 4100
+    },
+    {
+      "id": "yt-suMfqk8fWuk",
+      "num": 7,
+      "title": "16/សុត្តន្តបិដក​ ទីឃនិកាយ​ ភាគ១៥(បោដ្ឋបាទសូត្រ)Ven.Sem  Chanthy",
+      "duration_s": 3627
+    },
+    {
+      "id": "yt-5HnoUvQXSE8",
+      "num": 8,
+      "title": "15/សុត្តន្តបិដក​ ទីឃនិកាយ​ ភាគ១៥(មហាសីហនាទសូត្រ)Ven.Sem  Chanthy",
+      "duration_s": 3958
+    },
+    {
+      "id": "yt-OU1ZWv7gJUQ",
+      "num": 9,
+      "title": "14/សុត្តន្តបិដក​ ទីឃនិកាយ​ ភាគ១៥(ជាលិយសូត្រ)Ven.Sem  Chanthy",
+      "duration_s": 3705
+    },
+    {
+      "id": "yt-xVw-bEQOSGI",
+      "num": 10,
+      "title": "13/សុត្តន្តបិដក​ ទីឃនិកាយ​ ភាគ១៥(មហាលិសូត្រ)Ven.Sem  Chanthy",
+      "duration_s": 3679
+    },
+    {
+      "id": "yt-qrFW6sGXZs8",
+      "num": 11,
+      "title": "12/សុត្តន្តបិដក​ ទីឃនិកាយ​ ភាគ១៥(កូដទន្តសូត្រ)Ven.Sem  Chanthy",
+      "duration_s": 6007
+    },
+    {
+      "id": "yt-0LNMcDm1hUs",
+      "num": 12,
+      "title": "9/សុត្តន្តបិដក​ ទីឃនិកាយ​ ភាគ១៤(សោណទណ្ឌសូត្រ)Ven.Sem  Chanthy",
+      "duration_s": 6371
+    },
+    {
+      "id": "yt-LuuorszqCnU",
+      "num": 13,
+      "title": "8/សុត្តន្តបិដក​ ទីឃនិកាយ​ ភាគ១៤(អម្ពដ្ឋសូត្រ​ ទី៣/វិជ្ជានិងចរណៈ)Ven.Sem Chanthy",
+      "duration_s": 5341
+    },
+    {
+      "id": "yt-Fq5PScieyIQ",
+      "num": 14,
+      "title": "7/សុត្តន្តបិដក​ ទីឃនិកាយ​ ភាគ១៤(អម្ពដ្ឋសូត្រ​ ទី៣)Ven.Sem Chanthy",
+      "duration_s": 4446
+    },
+    {
+      "id": "yt-dPYJ_B2_4B8",
+      "num": 15,
+      "title": "6/សុត្តន្តបិដក​ ទីឃនិកាយ​  ភាគ១៤​ (សាមញ្ញ​ផលសូត្រ​ ទី២/ផលសមណប្បដិបត្តិ)Ven.Sem Chanthy",
+      "duration_s": 6770
+    },
+    {
+      "id": "yt-1HVaCXtjyR0",
+      "num": 16,
+      "title": "5/សុត្តន្តបិដក​ ទីឃនិកាយ​  ភាគ១៤​ (សាមញ្ញ​ផលសូត្រ​ ទី២)​Ven.Sem Chanthy",
+      "duration_s": 5757
+    },
+    {
+      "id": "yt-Ctq-AmptBKg",
+      "num": 17,
+      "title": "ខ្លឹមសារសង្ខេប​ព្រហ្មជាលសូត្រ​ Ven.Sem Chanthy",
+      "duration_s": 607
+    },
+    {
+      "id": "yt-A-IEVPOlieI",
+      "num": 18,
+      "title": "5/គម្ពីរព្រះសូត្រ​ បិដកលេខ១៤​(​ អបរន្តកប្បិកទិដ្ឋិ​ ៤៤)​ Ven.Sem Chanthy",
+      "duration_s": 6392
+    },
+    {
+      "id": "yt-Mtzz5gUXkgY",
+      "num": 19,
+      "title": "4/គម្ពីរព្រះសូត្រ​ បិដកលេខ​ ១៤(សញ្ញីវាទ​ ១៦)​ Ven.Sem Chanthy",
+      "duration_s": 4805
+    },
+    {
+      "id": "yt-cKvpOcvlk-s",
+      "num": 20,
+      "title": "3/គម្ពីរព្រះសូត្រ​ បិដកលេខ​ ១៤(បុព្វន្តកប្បិកទិដ្ឋិ​ ១៨)​ Ven.Sem Chanthy",
+      "duration_s": 5795
+    },
+    {
+      "id": "yt-9cYhRMzKd9k",
+      "num": 21,
+      "title": "2/គម្ពីរព្រះសូត្រ​ បិដកលេខ​ ១៤(តិរច្ឆានវិជ្ជា)​Ven.Sem Chanthy",
+      "duration_s": 5529
+    },
+    {
+      "id": "yt-wnOR3yjCW3w",
+      "num": 22,
+      "title": "1/គម្ពីរព្រះសូត្រ​ បិដកភាគ១៤(ព្រហ្មជាលសូត្រ)Ven.Sem Chanthy",
+      "duration_s": 4008
+    }
+  ]
+}

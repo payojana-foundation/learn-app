@@ -892,6 +892,61 @@
       ]
     },
     {
+      "slug": "abhidhamma-daily-life",
+      "name_km": "គម្រោងព្រះអភិធម្មក្នុងជីវិតប្រចាំថ្ងៃ",
+      "name_en": "Abhidhamma for Daily Life Project",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "course_ids": [
+        "yt-pl-PLCmznkObD5Rw",
+        "yt-pl-PLVvR8VVJUXc4",
+        "yt-pl-PLFovdIRaMh1s",
+        "yt-pl-PLXXDdk8UVV30",
+        "yt-pl-PLc4-VLHiWcRvyyt9g6vO2ud4ppXU6EaGf",
+        "yt-pl-PLc4-VLHiWcRv--diQbANwjYToWpeqNt3O",
+        "yt-pl-PLc4-VLHiWcRuNr7nIuDRTwozbOT48AdP_",
+        "yt-pl-PLc4-VLHiWcRtFLP8ubxD-1mp8bZ-M7O-F",
+        "yt-pl-PLc4-VLHiWcRu2reeA1ceWgjyr0z6HCHhr",
+        "yt-pl-PLc4-VLHiWcRu5CE0YnKH236YnRT-espGS",
+        "yt-pl-PLc4-VLHiWcRu_40p9iZyTnvU1hMAw6Z7Z",
+        "yt-pl-PLc4-VLHiWcRvc4Z-4cQzK2SPnplSsV0bf",
+        "yt-pl-PLc4-VLHiWcRug9_3zgI6_hI49xmtbyyuo",
+        "yt-pl-PLc4-VLHiWcRuSERz-job0r5YXfEFGGEeZ",
+        "yt-pl-PLc4-VLHiWcRv_ECu1FZ6afapxjiKcy16C",
+        "yt-pl-PLc4-VLHiWcRvzMGbSlolG21LGsgGnMXOR",
+        "yt-pl-PLc4-VLHiWcRsod6AxqVr6SXNdYK54fPvP",
+        "yt-pl-PLc4-VLHiWcRvNFYBl35lSgAKhkUXKa_CQ",
+        "yt-pl-PLc4-VLHiWcRt-ic-nozz0YfOhQ9ZP0HH-",
+        "yt-pl-PLc4-VLHiWcRu2rKsPOnRZV9GKC-iMnKIi",
+        "yt-pl-PLc4-VLHiWcRsrpFnxJ69xBoT94VH_BslA",
+        "yt-pl-PLc4-VLHiWcRudtTAVkvCsI4B3SfYl5juS",
+        "yt-pl-PLc4-VLHiWcRu0ZNFQ1DQ60BcgIy64pKxk",
+        "yt-pl-PLc4-VLHiWcRu1RtZlqGDE3qqqpsX_doSZ",
+        "yt-pl-PLc4-VLHiWcRsIccxigAfprMjBUqEGcRgQ",
+        "yt-pl-PLc4-VLHiWcRvewQBcMtutn538vuH3DRuR",
+        "yt-pl-PLc4-VLHiWcRtfWhKbFsQ0OZMf_V4yeK6x",
+        "yt-pl-PLc4-VLHiWcRvI80i09Uj-gNoN-7b-pI5V",
+        "yt-pl-PLc4-VLHiWcRseNV2ziwxi6Y1OBGTgNVQ0",
+        "yt-pl-PLc4-VLHiWcRvUl10-npyTMUqXM0Fz2SqW",
+        "yt-pl-PLc4-VLHiWcRud3S1I2ru3Wv6K1AjiE7nj",
+        "yt-pl-PLc4-VLHiWcRvRwjGvr3I_K2bKTUIJ23S2",
+        "yt-pl-PLc4-VLHiWcRvWA9WU0caOt6cllThtBAPD",
+        "yt-pl-PLc4-VLHiWcRvxX_IhmFtJxerCfmtp6F9g",
+        "yt-pl-PLc4-VLHiWcRvLO0DzHRj8dYjhOM4qIMd6",
+        "yt-pl-PLc4-VLHiWcRulcE5UfSrTNRVx8TrSVqZe",
+        "yt-pl-PLc4-VLHiWcRtyEcILy5U76TAr3Y9ne9DZ",
+        "yt-pl-PLc4-VLHiWcRsfaqniLxhX_dD_P9Zgxef3",
+        "yt-pl-PLc4-VLHiWcRtQa9tStd_lmBofnShVvBpz",
+        "yt-pl-PLc4-VLHiWcRv1uB5nBcT799v2oVD57EJP",
+        "yt-pl-PLc4-VLHiWcRukw7ZMa5fwfz8HUtADMuhs",
+        "yt-pl-PLc4-VLHiWcRtlrOCI5eGa7Dv6W3_B3y6a",
+        "yt-pl-PLc4-VLHiWcRtn_1yb69gkBPDIafbISVIT",
+        "yt-pl-PLc4-VLHiWcRuRvPAVDkAQaTjP6ckjVE3e",
+        "yt-pl-PLc4-VLHiWcRt3gyRbRDZLYTwbXPZaD_Jg"
+      ]
+    },
+    {
       "slug": "wat-khmer-arizona",
       "name_km": "វត្តខ្មែរ អារិហ្សូណា",
       "name_en": "Wat Khmer Arizona",
@@ -899,8 +954,14 @@
         "sem-chanthy"
       ],
       "course_ids": [
-        "yt-pl-PLA2Y9KGNoDzb9hOHny6mzuz5W5qBCg7vG",
+        "yt-pl-PLA2Y9KGNoDzaFZo3u47rmX_iF5NIlXgj4",
         "yt-pl-PLA2Y9KGNoDzZB5XYJinpkzoKFCdO_He3F",
+        "yt-pl-PLA2Y9KGNoDzbHInBPlieioNAAWGdFdsRQ",
+        "yt-pl-PLA2Y9KGNoDzakJ54kVqkhvoZoLz0fcEa2",
+        "yt-pl-PLA2Y9KGNoDzb6cQicgu9RrOc5UeHlv_vK",
+        "yt-pl-PLA2Y9KGNoDzbGj2AK-XBkasKXr41QkFF1",
+        "yt-pl-PLA2Y9KGNoDzZSbIiRMM0ihJ2VFRqsMYOt",
+        "yt-pl-PLA2Y9KGNoDzY0gQwqG4urTEIxne-xR6x4",
         "yt-pl-PLA2Y9KGNoDzbd-Ki0oDY6kLaHJ_W8S0R2"
       ]
     }
@@ -984,14 +1045,509 @@
       "teaching_points": []
     },
     {
-      "id": "yt-pl-PLA2Y9KGNoDzb9hOHny6mzuz5W5qBCg7vG",
+      "id": "yt-pl-PLCmznkObD5Rw",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បរិច្ឆេទទី៣ បកិណ្ណក(៣០.០៩.២០២៦)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 20,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLVvR8VVJUXc4",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "ចេតសិកព្រះសង្ឃ(២២.០៩.២០២៦)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 18,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLFovdIRaMh1s",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បរិច្ឆេទទី១ ខ្លីៗ បង្រៀនព្រះសង្ឃ(១០.០៩.២០២៦)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 33,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLXXDdk8UVV30",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បរិច្ឆេទទី៩ (14.07.2026)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 41,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRvyyt9g6vO2ud4ppXU6EaGf",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បរិច្ឆេទទី១ ព្រះសង្ឃ (០៥,០៥,២០២៦)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 55,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRv--diQbANwjYToWpeqNt3O",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "សំឡេងធម៌តាមពុទ្ធស្ថានឆ្នាំ២០២៥",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 1,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRuNr7nIuDRTwozbOT48AdP_",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បរិច្ឆេទទី ៦ ក្រុមយុវជន (២៥,០២,២០២៦)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 57,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRtFLP8ubxD-1mp8bZ-M7O-F",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បរិច្ឆេទទី៧ ថ្ងៃ (១៨.០២.២០២៦)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 112,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRu2reeA1ceWgjyr0z6HCHhr",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បរិច្ឆេទទី៨ ព្រះសង្ឃ(09.12.2026)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 23,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRu5CE0YnKH236YnRT-espGS",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "សន្ទនាព្រះធម៌ថ្ងៃឧបោសថសីល",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 42,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRu_40p9iZyTnvU1hMAw6Z7Z",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "ពុទ្ធភូមិ (១៤.១០.២០២៥)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 24,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRvc4Z-4cQzK2SPnplSsV0bf",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បរិច្ឆេទទី៧ ព្រះសង្ឃ (២៥,០៨,២០២៥)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 34,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRug9_3zgI6_hI49xmtbyyuo",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បរិច្ឆេទទី៥ ព្រះសង្ឃ (២៤.០៦.២០២៥)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 31,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRuSERz-job0r5YXfEFGGEeZ",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បរិច្ឆេទទី៥ ពេលថ្ងៃ (២៣.០៦.២០២៥)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 76,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRv_ECu1FZ6afapxjiKcy16C",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "ចេតសិកបរមត្ថវគ្គថ្មី (១៨.០៦.២០២៥)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 62,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRvzMGbSlolG21LGsgGnMXOR",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បរិច្ឆេទទី៤ បង្រៀនព្រះសង្ឃ (២១.០៤.២០២៥)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 22,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRsod6AxqVr6SXNdYK54fPvP",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បរិច្ឆេទទី ៦ រូបបមត្ថ (០២.១១.២០២៤)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 55,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRvNFYBl35lSgAKhkUXKa_CQ",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "ធម្មទានអប់រំខ្លីៗ",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 151,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRt-ic-nozz0YfOhQ9ZP0HH-",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "ធម៌សម្រាប់កុមារ និងយុវជន (04.08.2024)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 55,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRu2rKsPOnRZV9GKC-iMnKIi",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "មេរៀនចេតសិកបរមត្ថ (16.03.2024)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 58,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRsrpFnxJ69xBoT94VH_BslA",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "សន្ទនាពីមង្គលសូត្រ",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 4,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRudtTAVkvCsI4B3SfYl5juS",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បកិណ្ណកសង្គហៈ ចន្ទ អង្គារ (២០២១)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 34,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRu0ZNFQ1DQ60BcgIy64pKxk",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បកិណ្ណកសង្គហ មេរៀនខ្លីៗ (2021)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 42,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRu1RtZlqGDE3qqqpsX_doSZ",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "ទុកមាតិកា (2021)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 52,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRsIccxigAfprMjBUqEGcRgQ",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បរិច្ឆេទទី៦ (2021)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 26,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRvewQBcMtutn538vuH3DRuR",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "មេរៀនធម្មសង្គណី",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 21,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRtfWhKbFsQ0OZMf_V4yeK6x",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "ចេតសិកបរបមត្ថ (Chapter2)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 34,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRvI80i09Uj-gNoN-7b-pI5V",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "A Short Lessions (3) បរិច្ឆេទទី ៦",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 32,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRseNV2ziwxi6Y1OBGTgNVQ0",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "ភ្នំពេញផ្សារដើមគ បរិច្ឆេទទី១",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 40,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRvUl10-npyTMUqXM0Fz2SqW",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "A short lessons video 2 (ចេតសិក)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 49,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRud3S1I2ru3Wv6K1AjiE7nj",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "A Short Lessons Video",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 27,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRvRwjGvr3I_K2bKTUIJ23S2",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "អភិធម្មបរិច្ឆេទទី ៨ (2020)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 13,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRvWA9WU0caOt6cllThtBAPD",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បរិច្ឆេទទី៧ វគ្គ២ (2020)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 19,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRvxX_IhmFtJxerCfmtp6F9g",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "មេរៀនបរាភវសូត្រ (២០២០)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 10,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRvLO0DzHRj8dYjhOM4qIMd6",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "ព្រះអភិធម្មសម្រាប់ក្រុមយុវជន",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 22,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRulcE5UfSrTNRVx8TrSVqZe",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បរិច្ឆេទទី ៥ វគ្គថ្មី​(២០២០)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 58,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRtyEcILy5U76TAr3Y9ne9DZ",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "All knowledges ចំណេះដឹងព្រះធម៌ទូទៅ",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 12,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRsfaqniLxhX_dD_P9Zgxef3",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បរិច្ឆេទទី ៤ ថ្មី",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 32,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRtQa9tStd_lmBofnShVvBpz",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "អភិធម្មបរិច្ឆទទី៣ថ្មី",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 23,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRv1uB5nBcT799v2oVD57EJP",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "សិក្សាអំពីព្រះសូត្រ (អានបិដក)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 45,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRukw7ZMa5fwfz8HUtADMuhs",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បរិច្ឆេទទី៦ (Chapter 6)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 28,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRtlrOCI5eGa7Dv6W3_B3y6a",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "បរិច្ឆេទទី៧ (Chapter 7)",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 34,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRtn_1yb69gkBPDIafbISVIT",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "ព្រះអភិធម្មបរិច្ឆេទទី ២",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 42,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRuRvPAVDkAQaTjP6ckjVE3e",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "មេរៀនព្រះអភិធម្មបរិច្ឆេទទី៥",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 45,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLc4-VLHiWcRt3gyRbRDZLYTwbXPZaD_Jg",
+      "kind": "partner",
+      "partner_slug": "abhidhamma-daily-life",
+      "title": "ព្រះអភិធម្មបរិច្ឆេទទី១",
+      "teacher_slugs": [
+        "yon-yi"
+      ],
+      "lesson_count": 60,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLA2Y9KGNoDzaFZo3u47rmX_iF5NIlXgj4",
       "kind": "partner",
       "partner_slug": "wat-khmer-arizona",
-      "title": "សិក្សាព្រះត្រៃបិដក ឆ្នាំទី៣៧ វត្តសំពៅមាស",
+      "title": "សិក្សាព្រះវិន័យ គម្ពីរមូលសិក្ខា-ដីកា",
       "teacher_slugs": [
         "sem-chanthy"
       ],
-      "lesson_count": 62,
+      "lesson_count": 20,
       "teaching_points": []
     },
     {
@@ -1003,6 +1559,72 @@
         "sem-chanthy"
       ],
       "lesson_count": 1,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLA2Y9KGNoDzbHInBPlieioNAAWGdFdsRQ",
+      "kind": "partner",
+      "partner_slug": "wat-khmer-arizona",
+      "title": "អភិធម្មបិដក",
+      "teacher_slugs": [
+        "sem-chanthy"
+      ],
+      "lesson_count": 11,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLA2Y9KGNoDzakJ54kVqkhvoZoLz0fcEa2",
+      "kind": "partner",
+      "partner_slug": "wat-khmer-arizona",
+      "title": "គម្ពីរព្រះសូត្រ",
+      "teacher_slugs": [
+        "sem-chanthy"
+      ],
+      "lesson_count": 22,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLA2Y9KGNoDzb6cQicgu9RrOc5UeHlv_vK",
+      "kind": "partner",
+      "partner_slug": "wat-khmer-arizona",
+      "title": "ព្រះវិន័យបិដក",
+      "teacher_slugs": [
+        "sem-chanthy"
+      ],
+      "lesson_count": 17,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLA2Y9KGNoDzbGj2AK-XBkasKXr41QkFF1",
+      "kind": "partner",
+      "partner_slug": "wat-khmer-arizona",
+      "title": "សិក្សាព្រះសូត្រ  ដោយភិក្ខុធម្មសិរី",
+      "teacher_slugs": [
+        "sem-chanthy"
+      ],
+      "lesson_count": 141,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLA2Y9KGNoDzZSbIiRMM0ihJ2VFRqsMYOt",
+      "kind": "partner",
+      "partner_slug": "wat-khmer-arizona",
+      "title": "សិក្សាគម្ពីរព្រះត្រៃបិដក",
+      "teacher_slugs": [
+        "sem-chanthy"
+      ],
+      "lesson_count": 49,
+      "teaching_points": []
+    },
+    {
+      "id": "yt-pl-PLA2Y9KGNoDzY0gQwqG4urTEIxne-xR6x4",
+      "kind": "partner",
+      "partner_slug": "wat-khmer-arizona",
+      "title": "Ven.Sem Chanthy  សិក្សាព្រះសូត្រ",
+      "teacher_slugs": [
+        "sem-chanthy"
+      ],
+      "lesson_count": 66,
       "teaching_points": []
     },
     {
@@ -1019,7 +1641,198 @@
   ],
   "partner_terms": [],
   "partner_retired": {
-    "courses": {},
-    "lessons": {}
+    "courses": {
+      "yt-pl-PLA2Y9KGNoDzb9hOHny6mzuz5W5qBCg7vG": {
+        "since": "2026-12-08"
+      }
+    },
+    "lessons": {
+      "yt--2ZnbsST9EA": {
+        "since": "2026-12-08"
+      },
+      "yt--JeUbe5_fHg": {
+        "since": "2026-12-08"
+      },
+      "yt--v4aZVO3arM": {
+        "since": "2026-12-08"
+      },
+      "yt-0dlGIk6ZvCM": {
+        "since": "2026-12-08"
+      },
+      "yt-1AU6zIteoq8": {
+        "since": "2026-12-08"
+      },
+      "yt-3Wb3FUSrJBw": {
+        "since": "2026-12-08"
+      },
+      "yt-4DbJONjbfrk": {
+        "since": "2026-12-08"
+      },
+      "yt-9JPw2NCwDuQ": {
+        "since": "2026-12-08"
+      },
+      "yt-BNd_Y1dSaYw": {
+        "since": "2026-12-08"
+      },
+      "yt-Bv0AXlNhsWE": {
+        "since": "2026-12-08"
+      },
+      "yt-FoQ9Bo81nsE": {
+        "since": "2026-12-08"
+      },
+      "yt-G6Qt04UH2Mc": {
+        "since": "2026-12-08"
+      },
+      "yt-GSlc7u0PX8I": {
+        "since": "2026-12-08"
+      },
+      "yt-Gs5IrsKUjIk": {
+        "since": "2026-12-08"
+      },
+      "yt-HdxmD1LC1R8": {
+        "since": "2026-12-08"
+      },
+      "yt-HudZUmXdTUw": {
+        "since": "2026-12-08"
+      },
+      "yt-I-3qDF_uegk": {
+        "since": "2026-12-08"
+      },
+      "yt-IgQlQRMRRwI": {
+        "since": "2026-12-08"
+      },
+      "yt-JBS51ohYC4w": {
+        "since": "2026-12-08"
+      },
+      "yt-JI2CyCEsm0M": {
+        "since": "2026-12-08"
+      },
+      "yt-KvXqQazRz5c": {
+        "since": "2026-12-08"
+      },
+      "yt-L5iJ91F2cYQ": {
+        "since": "2026-12-08"
+      },
+      "yt-N4FyB9sb_Z0": {
+        "since": "2026-12-08"
+      },
+      "yt-Nn9cxOQDcQI": {
+        "since": "2026-12-08"
+      },
+      "yt-OEjTnh82Ut8": {
+        "since": "2026-12-08"
+      },
+      "yt-PTLOa_3upug": {
+        "since": "2026-12-08"
+      },
+      "yt-PaSTPMNa9pQ": {
+        "since": "2026-12-08"
+      },
+      "yt-PxKTZ4IrHDE": {
+        "since": "2026-12-08"
+      },
+      "yt-Q2OgZZTUl9M": {
+        "since": "2026-12-08"
+      },
+      "yt-QUPpsr6DcoE": {
+        "since": "2026-12-08"
+      },
+      "yt-RlYTbbeZ9-U": {
+        "since": "2026-12-08"
+      },
+      "yt-SIUKN-cA62Q": {
+        "since": "2026-12-08"
+      },
+      "yt-SUCg7NzUNaA": {
+        "since": "2026-12-08"
+      },
+      "yt-TYf-v04BBZk": {
+        "since": "2026-12-08"
+      },
+      "yt-Vumzp4lgo6A": {
+        "since": "2026-12-08"
+      },
+      "yt-ZZFOwXgNHIM": {
+        "since": "2026-12-08"
+      },
+      "yt-Ze2ViBbnK74": {
+        "since": "2026-12-08"
+      },
+      "yt-_M96y8T_utc": {
+        "since": "2026-12-08"
+      },
+      "yt-_eQot3T9wF0": {
+        "since": "2026-12-08"
+      },
+      "yt-cGtnpQJKJo8": {
+        "since": "2026-12-08"
+      },
+      "yt-gwmycaARU5M": {
+        "since": "2026-12-08"
+      },
+      "yt-hbbhZ23Os3Q": {
+        "since": "2026-12-08"
+      },
+      "yt-hfO0dW-srCg": {
+        "since": "2026-12-08"
+      },
+      "yt-i0BGUCectGM": {
+        "since": "2026-12-08"
+      },
+      "yt-i5IgQLyiSt8": {
+        "since": "2026-12-08"
+      },
+      "yt-ioxIFEP0dFo": {
+        "since": "2026-12-08"
+      },
+      "yt-iszzOtECgl8": {
+        "since": "2026-12-08"
+      },
+      "yt-kLvkiROF9V8": {
+        "since": "2026-12-08"
+      },
+      "yt-kZqt1v7a6kc": {
+        "since": "2026-12-08"
+      },
+      "yt-kqZsrFwUmVc": {
+        "since": "2026-12-08"
+      },
+      "yt-l31U5Bovdig": {
+        "since": "2026-12-08"
+      },
+      "yt-lJm4X9xkhaQ": {
+        "since": "2026-12-08"
+      },
+      "yt-nJFDC2nOjag": {
+        "since": "2026-12-08"
+      },
+      "yt-pyYKPMMf9kg": {
+        "since": "2026-12-08"
+      },
+      "yt-qDPC6lDYgG4": {
+        "since": "2026-12-08"
+      },
+      "yt-rFcOg0QomtM": {
+        "since": "2026-12-08"
+      },
+      "yt-spr60_SkoXY": {
+        "since": "2026-12-08"
+      },
+      "yt-xxqf9HXA4Kg": {
+        "since": "2026-12-08"
+      },
+      "yt-yu_IYVHpMb8": {
+        "since": "2026-12-08"
+      },
+      "yt-yw_SsX6Nlrk": {
+        "since": "2026-12-08"
+      },
+      "yt-z4kdqfp9z8M": {
+        "since": "2026-12-08"
+      },
+      "yt-zvA7rD01ER0": {
+        "since": "2026-12-08"
+      }
+    }
   }
 }

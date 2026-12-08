@@ -1,5 +1,196 @@
 {
   "_doc": "Bulk 10 P2: partner ids released before and not now (since = date); alias = the own lesson that adopted the video. Saved progress is never dropped.",
-  "courses": {},
-  "lessons": {}
+  "courses": {
+    "yt-pl-PLA2Y9KGNoDzb9hOHny6mzuz5W5qBCg7vG": {
+      "since": "2026-12-08"
+    }
+  },
+  "lessons": {
+    "yt--2ZnbsST9EA": {
+      "since": "2026-12-08"
+    },
+    "yt--JeUbe5_fHg": {
+      "since": "2026-12-08"
+    },
+    "yt--v4aZVO3arM": {
+      "since": "2026-12-08"
+    },
+    "yt-0dlGIk6ZvCM": {
+      "since": "2026-12-08"
+    },
+    "yt-1AU6zIteoq8": {
+      "since": "2026-12-08"
+    },
+    "yt-3Wb3FUSrJBw": {
+      "since": "2026-12-08"
+    },
+    "yt-4DbJONjbfrk": {
+      "since": "2026-12-08"
+    },
+    "yt-9JPw2NCwDuQ": {
+      "since": "2026-12-08"
+    },
+    "yt-BNd_Y1dSaYw": {
+      "since": "2026-12-08"
+    },
+    "yt-Bv0AXlNhsWE": {
+      "since": "2026-12-08"
+    },
+    "yt-FoQ9Bo81nsE": {
+      "since": "2026-12-08"
+    },
+    "yt-G6Qt04UH2Mc": {
+      "since": "2026-12-08"
+    },
+    "yt-GSlc7u0PX8I": {
+      "since": "2026-12-08"
+    },
+    "yt-Gs5IrsKUjIk": {
+      "since": "2026-12-08"
+    },
+    "yt-HdxmD1LC1R8": {
+      "since": "2026-12-08"
+    },
+    "yt-HudZUmXdTUw": {
+      "since": "2026-12-08"
+    },
+    "yt-I-3qDF_uegk": {
+      "since": "2026-12-08"
+    },
+    "yt-IgQlQRMRRwI": {
+      "since": "2026-12-08"
+    },
+    "yt-JBS51ohYC4w": {
+      "since": "2026-12-08"
+    },
+    "yt-JI2CyCEsm0M": {
+      "since": "2026-12-08"
+    },
+    "yt-KvXqQazRz5c": {
+      "since": "2026-12-08"
+    },
+    "yt-L5iJ91F2cYQ": {
+      "since": "2026-12-08"
+    },
+    "yt-N4FyB9sb_Z0": {
+      "since": "2026-12-08"
+    },
+    "yt-Nn9cxOQDcQI": {
+      "since": "2026-12-08"
+    },
+    "yt-OEjTnh82Ut8": {
+      "since": "2026-12-08"
+    },
+    "yt-PTLOa_3upug": {
+      "since": "2026-12-08"
+    },
+    "yt-PaSTPMNa9pQ": {
+      "since": "2026-12-08"
+    },
+    "yt-PxKTZ4IrHDE": {
+      "since": "2026-12-08"
+    },
+    "yt-Q2OgZZTUl9M": {
+      "since": "2026-12-08"
+    },
+    "yt-QUPpsr6DcoE": {
+      "since": "2026-12-08"
+    },
+    "yt-RlYTbbeZ9-U": {
+      "since": "2026-12-08"
+    },
+    "yt-SIUKN-cA62Q": {
+      "since": "2026-12-08"
+    },
+    "yt-SUCg7NzUNaA": {
+      "since": "2026-12-08"
+    },
+    "yt-TYf-v04BBZk": {
+      "since": "2026-12-08"
+    },
+    "yt-Vumzp4lgo6A": {
+      "since": "2026-12-08"
+    },
+    "yt-ZZFOwXgNHIM": {
+      "since": "2026-12-08"
+    },
+    "yt-Ze2ViBbnK74": {
+      "since": "2026-12-08"
+    },
+    "yt-_M96y8T_utc": {
+      "since": "2026-12-08"
+    },
+    "yt-_eQot3T9wF0": {
+      "since": "2026-12-08"
+    },
+    "yt-cGtnpQJKJo8": {
+      "since": "2026-12-08"
+    },
+    "yt-gwmycaARU5M": {
+      "since": "2026-12-08"
+    },
+    "yt-hbbhZ23Os3Q": {
+      "since": "2026-12-08"
+    },
+    "yt-hfO0dW-srCg": {
+      "since": "2026-12-08"
+    },
+    "yt-i0BGUCectGM": {
+      "since": "2026-12-08"
+    },
+    "yt-i5IgQLyiSt8": {
+      "since": "2026-12-08"
+    },
+    "yt-ioxIFEP0dFo": {
+      "since": "2026-12-08"
+    },
+    "yt-iszzOtECgl8": {
+      "since": "2026-12-08"
+    },
+    "yt-kLvkiROF9V8": {
+      "since": "2026-12-08"
+    },
+    "yt-kZqt1v7a6kc": {
+      "since": "2026-12-08"
+    },
+    "yt-kqZsrFwUmVc": {
+      "since": "2026-12-08"
+    },
+    "yt-l31U5Bovdig": {
+      "since": "2026-12-08"
+    },
+    "yt-lJm4X9xkhaQ": {
+      "since": "2026-12-08"
+    },
+    "yt-nJFDC2nOjag": {
+      "since": "2026-12-08"
+    },
+    "yt-pyYKPMMf9kg": {
+      "since": "2026-12-08"
+    },
+    "yt-qDPC6lDYgG4": {
+      "since": "2026-12-08"
+    },
+    "yt-rFcOg0QomtM": {
+      "since": "2026-12-08"
+    },
+    "yt-spr60_SkoXY": {
+      "since": "2026-12-08"
+    },
+    "yt-xxqf9HXA4Kg": {
+      "since": "2026-12-08"
+    },
+    "yt-yu_IYVHpMb8": {
+      "since": "2026-12-08"
+    },
+    "yt-yw_SsX6Nlrk": {
+      "since": "2026-12-08"
+    },
+    "yt-z4kdqfp9z8M": {
+      "since": "2026-12-08"
+    },
+    "yt-zvA7rD01ER0": {
+      "since": "2026-12-08"
+    }
+  }
 }

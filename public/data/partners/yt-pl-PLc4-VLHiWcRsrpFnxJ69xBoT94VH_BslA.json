@@ -1,0 +1,37 @@
+{
+  "id": "yt-pl-PLc4-VLHiWcRsrpFnxJ69xBoT94VH_BslA",
+  "kind": "partner",
+  "partner_slug": "abhidhamma-daily-life",
+  "title": "សន្ទនាពីមង្គលសូត្រ",
+  "teacher_slugs": [
+    "yon-yi"
+  ],
+  "playlist_uuid": "a4c3122d-6cd2-445e-91fe-a8530a7e25c2",
+  "teaching_points": [],
+  "lessons": [
+    {
+      "id": "yt-Ndmag-Ya5Fw",
+      "num": 1,
+      "title": "01 មង្គលទី ១១ កិរិយាបម្រើមាតាជាមង្គល/ យ៉ុន យី សន្ទនាពីមង្គល",
+      "duration_s": 2486
+    },
+    {
+      "id": "yt-Fs9z_RgA7Oc",
+      "num": 2,
+      "title": "02 មង្គលទី ១២ កិរិយាបម្រើនូវបិតាជាមង្គលដ៏ឧត្តម/ យ៉ុន យី សន្ទនាពីមង្គល",
+      "duration_s": 4634
+    },
+    {
+      "id": "yt-oEZnRxP_a2k",
+      "num": 3,
+      "title": "03 មង្គលទី ១៣ កិរិយាសង្គោះដល់បុត្រនិងភរិយាជាមង្គលដ៏ឧត្តម/ យ៉ុន យី សន្ទនា",
+      "duration_s": 2009
+    },
+    {
+      "id": "yt-qJz9CJ_Oe5Y",
+      "num": 4,
+      "title": "04 មង្គលទី ១៥ ទានញ្ច ការបរិច្ចាគទាន/ ភិក្ខុអគ្គចិត្តោ យ៉ុន យី សន្ទនា",
+      "duration_s": 2244
+    }
+  ]
+}

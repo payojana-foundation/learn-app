@@ -1,0 +1,79 @@
+{
+  "id": "yt-pl-PLA2Y9KGNoDzbHInBPlieioNAAWGdFdsRQ",
+  "kind": "partner",
+  "partner_slug": "wat-khmer-arizona",
+  "title": "អភិធម្មបិដក",
+  "teacher_slugs": [
+    "sem-chanthy"
+  ],
+  "playlist_uuid": "6e81144e-9fee-4306-bde3-e8f839cb155a",
+  "teaching_points": [],
+  "lessons": [
+    {
+      "id": "yt-LjM9y2bC7bQ",
+      "num": 1,
+      "title": "1/អភិធម្មបិដក​ ភាគ៧៨​(​ កុសលា​ ធម្មា​ អកុសលា​ ធម្មា​ អព្យាកតា​ ធម្មា)​ Ven.Sem Chanthy",
+      "duration_s": 4385
+    },
+    {
+      "id": "yt-vyhrN7uF4Mo",
+      "num": 2,
+      "title": "2/អភិធម្មបិដក ធម្មសង្គណិ​ ភាគ៧៨(វេទនត្តិកៈ គឺពួកបីនៃវេទនា) Ven.Sem Chanthy",
+      "duration_s": 2469
+    },
+    {
+      "id": "yt-ML_i3-EhqO4",
+      "num": 3,
+      "title": "3/ អភិធម្មបិដក ធម្មសង្គណិ ភាគ៧៨ (ពួកធម៌ជាវិបាក) Ven.Sem Chanthy",
+      "duration_s": 5615
+    },
+    {
+      "id": "yt-_svMLY0a5sk",
+      "num": 4,
+      "title": "4/អភិធម្មបិដក ធម្មសង្គណិ ភាគ៧៨ (ឧបាទិន្នត្តិកៈ) Ven.Sem Chanthy",
+      "duration_s": 5305
+    },
+    {
+      "id": "yt-V2NSlzUuOus",
+      "num": 5,
+      "title": "5/អភិធម្មបិដក ធម្មសង្គណិ ភាគ៧៨ (សង្កិលិដ្ឋសង្កិលេសិកដ្ឋិកៈ /ពួកធម៌ដែលសៅហ្មង) Ven.Sem Chanthy",
+      "duration_s": 6005
+    },
+    {
+      "id": "yt-LTeyEJS2ONs",
+      "num": 6,
+      "title": "6/អភិធម្មបិដក ធម្មសង្គណិ ភាគ៧៨​ (វិតក្កត្តិកៈ/ពួកធម៌ជាប់ដោយសេចក្ដីត្រិះរិះពិចារណា)Ven.Sem Chanthy",
+      "duration_s": 5158
+    },
+    {
+      "id": "yt-ldLdMyO5cXo",
+      "num": 7,
+      "title": "7/អភិធម្មបិដក ធម្មសង្គណិ ភាគ៧៨​ (បីតិត្តិកៈ/ប្រភេទបីនៃពួកធម៌ប្រកបដោយបីតិ)Ven.Sem Chanthy",
+      "duration_s": 3967
+    },
+    {
+      "id": "yt-Qsi725oPoaU",
+      "num": 8,
+      "title": "8/អភិធម្មបិដក ធម្មសង្គណិ ភាគ៧៨​ (ទស្សនត្តិកៈ/ពួកធម៌ដែលត្រូវលះដោយការឃេីញ)Ven.Sem Chanthy",
+      "duration_s": 6233
+    },
+    {
+      "id": "yt-SuctkJoBq-c",
+      "num": 9,
+      "title": "9/អភិធម្មបិដក ធម្មសង្គណិ ភាគ៧៨​ (តទនន្តរត្តិកៈ/អាចយគាមត្តិកៈ)​Ven.Sem Chanthy",
+      "duration_s": 4708
+    },
+    {
+      "id": "yt-wVrp5yz9C8I",
+      "num": 10,
+      "title": "10/អភិធម្មបិដក ធម្មសង្គណិ ភាគ៧៨​ (សេក្ខត្តិកៈ​ )Ven.Sem  Chanthy",
+      "duration_s": 3526
+    },
+    {
+      "id": "yt-mRIuG9zQdHQ",
+      "num": 11,
+      "title": "11/អភិធម្មបិដក ធម្មសង្គណិ ភាគ៧៨​ ( បរិត្តត្តិកៈ)Ven.Sem  Chanthy",
+      "duration_s": 5798
+    }
+  ]
+}

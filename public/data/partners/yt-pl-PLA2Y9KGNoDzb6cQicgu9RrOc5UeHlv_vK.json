@@ -1,0 +1,115 @@
+{
+  "id": "yt-pl-PLA2Y9KGNoDzb6cQicgu9RrOc5UeHlv_vK",
+  "kind": "partner",
+  "partner_slug": "wat-khmer-arizona",
+  "title": "ព្រះវិន័យបិដក",
+  "teacher_slugs": [
+    "sem-chanthy"
+  ],
+  "playlist_uuid": "72c6b935-5106-4fa9-a175-cdb4e7480007",
+  "teaching_points": [],
+  "lessons": [
+    {
+      "id": "yt-J8RF7mApixg",
+      "num": 1,
+      "title": "សញ្ចរិត្តសិក្ខាបទ ទី ៥ (សង្ឃាទិសេស)ការផ្សំផ្គុំគូស្រករ Ven.Sem chanthy",
+      "duration_s": 1081
+    },
+    {
+      "id": "yt-qjUV8d4ShaE",
+      "num": 2,
+      "title": "17/ព្រះវិន័យបិដកភាគ២​ សង្ឃាទិសេស១៣​ (អត្តកាមបរិចរិយាសិក្ខាបទទ៤)Ven.Sem Chanthy",
+      "duration_s": 4544
+    },
+    {
+      "id": "yt-TZqtSPRMPKc",
+      "num": 3,
+      "title": "16/ព្រះវិន័យបិដក​ភាគ១​ សង្ឃាទិសេស១៣(កាយសំសគ្គសិក្ខាបទទី២) Ven.Sem Chanthy",
+      "duration_s": 5179
+    },
+    {
+      "id": "yt-rdBeb8XOGEY",
+      "num": 4,
+      "title": "15/ព្រះវិន័យបិដក​ភាគ១​ សង្ឃាទិសេស១៣(សុក្កវិស្សដ្ឋិសិក្ខាបទទី១)​ Ven.Sem Chanthy",
+      "duration_s": 6891
+    },
+    {
+      "id": "yt-_0vBkx8MloY",
+      "num": 5,
+      "title": "14/ព្រះវិន័យបិដក​ភាគ១​  ឈ្មោះឧត្តរិមនុស្សធម្មសិក្ខាបទ ទី៤​ Ven.Sem Chanthy",
+      "duration_s": 7352
+    },
+    {
+      "id": "yt-rIPCGb_1yIY",
+      "num": 6,
+      "title": "13/ព្រះវិន័យបិដក​ភាគ១​  មនុស្សវិគ្គហសិក្ខាបទ ទី៣ (វិជ្ជាមយប្បយោគ/ឥទ្ធិមយប្បយោគ) Ven.Sem Chanthy",
+      "duration_s": 4282
+    },
+    {
+      "id": "yt-ozlvY79qyAI",
+      "num": 7,
+      "title": "12/ព្រះវិន័យបិដក​ភាគ១​  មនុស្សវិគ្គហសិក្ខាបទ ទី៣ (ថាវរប្រយោគ) Ven.Sem Chanthy",
+      "duration_s": 4598
+    },
+    {
+      "id": "yt-bKi7YzWs9s0",
+      "num": 8,
+      "title": "11/ព្រះវិន័យបិដក​ភាគ១​  មនុស្សវិគ្គហសិក្ខាបទ ទី៣ (បទភាជនីយ) Ven.Sem Chanthy",
+      "duration_s": 3124
+    },
+    {
+      "id": "yt-4Ge1sPEYfF0",
+      "num": 9,
+      "title": "10/ព្រះវិន័យបិដក​ភាគ១​  មនុស្សវិគ្គហសិក្ខាបទ ទី៣ (អានាបាណស្សតិកម្មដ្ឋាន) Ven.Sem Chanthy",
+      "duration_s": 5080
+    },
+    {
+      "id": "yt-KEVII-s4YjI",
+      "num": 10,
+      "title": "9/ព្រះវិន័យបិដក​ភាគ១​  មនុស្សវិគ្គហសិក្ខាបទ ទី៣ (ការប្រព្រឹត្តបាណាតិបាត)Ven.Sem Chanthy",
+      "duration_s": 6017
+    },
+    {
+      "id": "yt-h70uYBU4Woc",
+      "num": 11,
+      "title": "8/ព្រះវិន័យបិដក​ភាគ១​  ហេតុនាំឱ្យបញ្ញត្តិអទិន្នាទាសិក្ខាបទ​Ven.Sem Chanthy",
+      "duration_s": 6400
+    },
+    {
+      "id": "yt-zF42anX2Xig",
+      "num": 12,
+      "title": "7/វិន័យបិដកភាគ១(លក្ខណៈវិនិច្ឆ័យព្រះធម្មវិន័យ​ ១៧ប្រការ)​ Ven.Sem Chanthy",
+      "duration_s": 6607
+    },
+    {
+      "id": "yt-eiyprFab3UY",
+      "num": 13,
+      "title": "6/វិន័យបិដកភាគ១(បទភាជនីយ៍/មេថុនធម្មនិងទ្វារមគ្គ៣០)​Ven.Sem Chanthy",
+      "duration_s": 5565
+    },
+    {
+      "id": "yt-zxMT6hc0c20",
+      "num": 14,
+      "title": "4/វិន័យបិដកភាគ១(បារាជិកណ្ឌ/បទភាជនីយ៍)​ Ven.Sem Chanthy",
+      "duration_s": 5538
+    },
+    {
+      "id": "yt-EUsYI5xwJN8",
+      "num": 15,
+      "title": "3/វិន័យបិដកភាគ១(បារាជិកកណ្ឌ​ សិក្ខាបទទី១​ បឋមប្បញ្ញត្តិ)​ Ven.Sem Chanthy",
+      "duration_s": 5742
+    },
+    {
+      "id": "yt-kDVsz99nGW0",
+      "num": 16,
+      "title": "2/វិន័យបិដកភាគ១(វេរញ្ជកណ្ឌបញ្ចប់)Ven.Sem Chanthy",
+      "duration_s": 5781
+    },
+    {
+      "id": "yt-GM9j18ogNtM",
+      "num": 17,
+      "title": "1/វិន័យបិដកភាគ១(វេរញ្ជកណ្ឌ) Ven.Sem Chanthy",
+      "duration_s": 5457
+    }
+  ]
+}
