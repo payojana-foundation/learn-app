@@ -26,6 +26,7 @@ const label = (lang: Lang): string => `<span class="plabel"><span aria-hidden="t
 
 const partnerName = (p: Partner, lang: Lang): string => esc(lang === 'en' && p.name_en ? p.name_en : p.name_km);
 
+// TODO: the _teacherBySlug parameters are unused since teacher names left partner display. Removing them needs edits in src/app.ts and the contract test, so they stay for now.
 /** A class card (list, partner page, teacher page, My Learning). */
 export function partnerClassCard(k: PartnerCourse, _teacherBySlug: Map<string, Teacher>, lang: Lang, prog?: PartnerProgress): string {
   const state = prog ? (prog.done_at ? `<span>✓ ${t('PARTNER_IS_DONE', lang)}</span>` : `<span>${t('PARTNER_STARTED', lang)}</span>`) : '';
