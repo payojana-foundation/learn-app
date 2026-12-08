@@ -24,17 +24,12 @@ const SECTION = 20;
 
 const label = (lang: Lang): string => `<span class="plabel"><span aria-hidden="true">▶</span> ${t('PARTNER_LABEL', lang)}</span>`;
 
-function teacherNames(slugs: string[], teacherBySlug: Map<string, Teacher>): string {
-  return slugs.map((s) => teacherBySlug.get(s)).filter((x): x is Teacher => !!x).map((tc) => esc(tc.name_km)).join(' · ');
-}
-
 const partnerName = (p: Partner, lang: Lang): string => esc(lang === 'en' && p.name_en ? p.name_en : p.name_km);
 
 /** A class card (list, partner page, teacher page, My Learning). */
-export function partnerClassCard(k: PartnerCourse, teacherBySlug: Map<string, Teacher>, lang: Lang, prog?: PartnerProgress): string {
+export function partnerClassCard(k: PartnerCourse, _teacherBySlug: Map<string, Teacher>, lang: Lang, prog?: PartnerProgress): string {
   const state = prog ? (prog.done_at ? `<span>✓ ${t('PARTNER_IS_DONE', lang)}</span>` : `<span>${t('PARTNER_STARTED', lang)}</span>`) : '';
   return `<button class="card pcard" data-nav="pclass" data-slug="${esc(k.partner_slug)}" data-id="${esc(k.id)}"><span class="t">${esc(k.title)}</span>
-  <span class="muted small">${teacherNames(k.teacher_slugs, teacherBySlug)}</span>
   <span class="meta"><span>${num(k.lesson_count, lang)} ${t('LESSONS', lang)}</span>${label(lang)}${state}</span></button>`;
 }
 
@@ -43,19 +38,17 @@ export function retiredClassCard(lang: Lang): string {
   return `<div class="card pcard retired" aria-disabled="true"><span class="t muted">${t('PARTNER_RETIRED', lang)}</span></div>`;
 }
 
-export function partnersView(d: PartnerData, teacherBySlug: Map<string, Teacher>, lang: Lang): string {
+export function partnersView(d: PartnerData, _teacherBySlug: Map<string, Teacher>, lang: Lang): string {
   return `<h1>${t('PARTNERS', lang)}</h1><div class="list" style="margin-top:14px">${d.partners
-    .map((p) => `<button data-nav="partner" data-slug="${esc(p.slug)}"><span>${partnerName(p, lang)}<br><span class="muted small">${teacherNames(p.teacher_slugs, teacherBySlug)}</span></span><span class="muted small">${num(p.course_ids.length, lang)} ${t('PARTNER_CLASSES', lang)}</span></button>`)
+    .map((p) => `<button data-nav="partner" data-slug="${esc(p.slug)}"><span>${partnerName(p, lang)}</span><span class="muted small">${num(p.course_ids.length, lang)} ${t('PARTNER_CLASSES', lang)}</span></button>`)
     .join('')}</div>`;
 }
 
 export function partnerView(p: Partner, d: PartnerData, teacherBySlug: Map<string, Teacher>, lang: Lang, prog: Record<string, PartnerProgress>): string {
   const classes = d.courses.filter((k) => k.partner_slug === p.slug);
-  const teachers = p.teacher_slugs.map((s) => teacherBySlug.get(s)).filter((x): x is Teacher => !!x);
   const other = lang === 'en' ? p.name_km : p.name_en;
   return `<div class="crumbs"><button class="link" data-nav="partners">${t('PARTNERS', lang)}</button></div>
   <h1>${partnerName(p, lang)}</h1>${other ? `<p class="muted" style="margin:0">${esc(other)}</p>` : ''}
-  ${teachers.length ? `<section style="margin-top:14px"><div class="sechead"><h2>${t('TEACHERS', lang)}</h2></div><div class="row">${teachers.map((tc) => `<button class="link" data-nav="teacher" data-slug="${esc(tc.slug)}">${esc(tc.name_km)}</button>`).join('')}</div></section>` : ''}
   <section style="margin-top:14px"><div class="sechead"><h2>${t('PARTNER_CLASSES', lang)}</h2><span class="muted small">${num(classes.length, lang)}</span></div>
   <div class="cgrid">${classes.map((k) => partnerClassCard(k, teacherBySlug, lang, prog[k.id])).join('')}</div></section>`;
 }
@@ -67,7 +60,7 @@ export function partnerView(p: Partner, d: PartnerData, teacherBySlug: Map<strin
 export function partnerClassView(
   k: PartnerClassFile,
   p: Partner,
-  teacherBySlug: Map<string, Teacher>,
+  _teacherBySlug: Map<string, Teacher>,
   lang: Lang,
   filter: string,
   prog: PartnerProgress | undefined,
@@ -96,7 +89,6 @@ export function partnerClassView(
     : '';
   return `<div class="chead"><div class="crumbs"><button class="link" data-nav="partner" data-slug="${esc(p.slug)}">${partnerName(p, lang)}</button></div>
   <h1>${esc(k.title)}</h1>
-  <div class="row">${k.teacher_slugs.map((s) => teacherBySlug.get(s)).filter((x): x is Teacher => !!x).map((tc) => `<button class="who" data-nav="teacher" data-slug="${esc(tc.slug)}">${tc.photo ? `<img src="/data/${esc(tc.photo)}" alt="">` : ''}<span>${esc(tc.name_km)}</span></button>`).join('')}</div>
   <div class="meta"><span>${num(k.lessons.length, lang)} ${t('LESSONS', lang)}</span>${label(lang)}</div>
   ${playerHtml}${status}</div>
   <section style="margin-top:20px"><form class="search" data-form="course-filter"><input name="f" type="search" value="${esc(filter)}" placeholder="${t('FILTER', lang)}" aria-label="${t('FILTER', lang)}"></form>
@@ -113,10 +105,10 @@ export function homePartnerSection(d: PartnerData, lang: Lang): string {
 }
 
 /** Search hits for partner classes (section), or ''. */
-export function partnerSearchHits(hits: PartnerCourse[], teacherBySlug: Map<string, Teacher>, lang: Lang, hl: (s: string) => string): string {
+export function partnerSearchHits(hits: PartnerCourse[], _teacherBySlug: Map<string, Teacher>, lang: Lang, hl: (s: string) => string): string {
   if (!hits.length) return '';
   return `<section><div class="sechead"><h2>${t('PARTNER_CLASSES', lang)}</h2></div><ul class="res">${hits
-    .map((k) => `<li><button data-nav="pclass" data-slug="${esc(k.partner_slug)}" data-id="${esc(k.id)}">${hl(k.title)}<span class="muted small">${teacherNames(k.teacher_slugs, teacherBySlug)} · ${t('PARTNER_LABEL', lang)}</span></button></li>`)
+    .map((k) => `<li><button data-nav="pclass" data-slug="${esc(k.partner_slug)}" data-id="${esc(k.id)}">${hl(k.title)}<span class="muted small">${t('PARTNER_LABEL', lang)}</span></button></li>`)
     .join('')}</ul></section>`;
 }
 
