@@ -96,7 +96,7 @@
   --ph: #e2d5b4;
   --done: #2f6b3a;
   --hl: #f2d7c2;
-  --chrome: #2b211b;
+  --chrome: #7f0204;
   --chrome-ink: #ede3c8;
   --chrome-muted: #b9a88c;
   --bar: rgba(237, 227, 200, 0.95);
@@ -111,14 +111,15 @@
     --bg: #1c1512;
     --panel: #261d18;
     --line: #4a3a2e;
-    --ink: #f0a48c;
+    --ink: #ede3c8;
     --muted: #b9a88c;
     --on-ink: #1c1512;
     --ph: #33271f;
     --done: #8fc79a;
     --hl: #3d2519;
-    --chrome: #0f0b09;
+    --chrome: #7f0204;
     --bar: rgba(28, 21, 18, 0.95);
+    --link: #f26000;
     color-scheme: dark;
   }
 }

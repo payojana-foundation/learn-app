@@ -17,7 +17,10 @@ These decisions are settled. Do not redesign them. If one blocks you, stop and e
   the screens; the empty P1 shell uses system fonts.)
 - Brand tokens (website v8): `#7F0204` text/links on `#EDE3C8` background; panel
   `#F6EFDD`; line `#C9B896`; muted `#6B5D48`. Leaf orange `#F26000` for graphics
-  only, never text. Content width ≤ 760 px; no horizontal scroll at phone width.
+  only, never text.
+  Exception (decided 2026-12-07): in dark mode only, #F26000
+  is permitted for links, active tabs, and buttons.
+  Content width ≤ 760 px; no horizontal scroll at phone width.
 - No login. Local-first: user data in IndexedDB database **`learn-app`**.
   Export/Import backup.
 - Repo: `payojana-foundation/learn-app` (private), branch `main` only.
