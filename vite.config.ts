@@ -88,7 +88,7 @@ export default defineConfig({
       // hash-verified, and stored in IndexedDB by the data layer.
       manifest: {
         name: 'ឃ្លាំងធម៌ ឌីជីថល',
-        short_name: 'ឃ្លាំងធម៌ ឌីជីថល',
+        short_name: 'ឃ្លាំងធម៌',
         description: 'Courses from 84000.digital teachers',
         // Deep links (/courses/:id/:num) are served by the SPA shell. Pin the
         // installed-PWA identity/launch to the root so a deep link never
