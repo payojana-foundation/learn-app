@@ -2,7 +2,7 @@
 # host is KillerPlayer, framed only on a partner class page after a tap, with its helper script
 # loaded once. No other host may be framed or scripted ('self' = the app's own scripts).
 /*
-  Content-Security-Policy: frame-src https://killerplayer.com; script-src 'self' https://killerplayer.com
+  Content-Security-Policy: frame-src https://killerplayer.com; script-src 'self' https://killerplayer.com https://static.cloudflareinsights.com
 
 /data/*
   Cache-Control: no-cache
