@@ -1,0 +1,39 @@
+name: Level audio
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_folder_id:
+        description: 'Google Drive source folder ID (MP3s to level)'
+        required: true
+        type: string
+
+jobs:
+  level:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - id: auth
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ secrets.GCP_WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ secrets.GCP_SERVICE_ACCOUNT }}
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          pip install --quiet google-api-python-client google-auth
+
+      - name: Level audio files
+        env:
+          SOURCE_FOLDER_ID: ${{ inputs.source_folder_id }}
+          OUTPUT_FOLDER_ID: ${{ secrets.DRIVE_OUTPUT_FOLDER_ID }}
+        run: |
+          python scripts/media/level_audio.py \
+            "$SOURCE_FOLDER_ID" \
+            "$OUTPUT_FOLDER_ID"
