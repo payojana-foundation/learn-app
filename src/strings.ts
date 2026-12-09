@@ -74,6 +74,7 @@ export const STRINGS = {
   ABOUT: { km: 'អំពីយើង', en: 'About' },
   FEEDBACK: { km: 'ផ្ដល់មតិ', en: 'Send feedback' },
   LANGUAGE: { km: 'ភាសា', en: 'Language' },
+  FONT_SIZE: { km: 'ទំហំអក្សរ', en: 'Text size' },
   OFFLINE: { km: 'ស្តាប់ពេលគ្មានអ៊ីនធឺណិត', en: 'Offline listening' },
   LINK_COPIED: { km: 'បានចម្លងតំណ', en: 'Link copied' },
   // bulk 09: the Khmer is copied from docs/kiro-bulk-09.md. DRAFT - needs reviewer approval.

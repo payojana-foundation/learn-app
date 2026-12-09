@@ -8,6 +8,7 @@
  */
 
 import { initLang, setLang, type Lang } from './lang';
+import { setFontSize, currentFontSize } from './fontsize';
 import { VACANA_BASE_URL, LIBRARY_BASE_URL } from './config';
 import { pathCourseIds, draftAllowed, startedCourseIds, courseCanFinish } from './data/companion';
 import type { CompanionCtx } from './ui/companion';
@@ -369,7 +370,7 @@ async function render(): Promise<void> {
   } else if (route.name === 'my') {
     html = await renderMy(savedIds);
   } else if (route.name === 'more') {
-    html = V.moreView(state.lang);
+    html = V.moreView(state.lang, currentFontSize());
   } else {
     html = V.notFoundView(state.lang);
   }
@@ -674,6 +675,11 @@ function wireEvents(): void {
     if (d.handoff != null) {
       e.preventDefault();
       window.open(handoffUrl(d.handoff), '_blank', 'noopener');
+      return;
+    }
+    if (d.setfontsize) {
+      setFontSize(d.setfontsize);
+      void render();
       return;
     }
     if (d.setlang) {

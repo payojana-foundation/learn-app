@@ -8,6 +8,7 @@
  */
 
 import type { Lang } from '../lang';
+import { FONT_SIZES, type FontSize } from '../fontsize';
 import { t, topicLabel, TOPICS } from '../strings';
 import { num, time, esc, cleanForSearch, displayTitle } from '../format';
 import type { Catalog, CatalogCourse, Course, Lesson, Teacher } from '../data/catalog';
@@ -343,7 +344,7 @@ export function myView(
   return `<h1>${t('TAB_MY', lang)}</h1>${branchPanelHtml(companion)}<div class="tabs" style="margin:12px 0">${tabs.map(([k, n]) => `<button data-mtab="${k}" aria-pressed="${tab === k}">${n}</button>`).join('')}</div><div class="stack">${b || `<div class="empty">${t('NOTHING', lang)}</div>`}</div>`;
 }
 
-export function moreView(lang: Lang): string {
+export function moreView(lang: Lang, fontSize: FontSize = '1'): string {
   const apps: [string, string | null, string][] = [
     ['Vacana', 'vacana', lang === 'km' ? 'កំពុងសាកល្បង' : 'In testing'],
     ['Library · បណ្ណាល័យ', 'library', lang === 'km' ? 'កំពុងសាកល្បង' : 'In testing'],
@@ -357,6 +358,7 @@ export function moreView(lang: Lang): string {
   <label class="list-import"><span>${t('IMPORT', lang)}</span><input type="file" accept="application/json" data-import hidden><span>⭱</span></label></div></section>
   <section><div class="list">
   <div><span>${t('LANGUAGE', lang)}</span><span class="lang" role="group"><button data-setlang="km" aria-pressed="${lang === 'km'}">ខ្មែរ</button><button data-setlang="en" aria-pressed="${lang === 'en'}">EN</button></span></div>
+  <div><span>${t('FONT_SIZE', lang)}</span><span class="lang fsz" role="group" aria-label="${t('FONT_SIZE', lang)}">${FONT_SIZES.map((s) => `<button data-setfontsize="${s}" aria-pressed="${fontSize === s}" aria-label="${s}">A</button>`).join('')}</span></div>
   <div><span>${t('OFFLINE', lang)}</span><span class="muted small">${lang === 'km' ? 'v1៖ ស្ទ្រីមតែប៉ុណ្ណោះ' : 'v1: streaming only'}</span></div></div></section>
   <p class="muted small rights">${esc(t('RIGHTS', lang))}</p>
   <div id="shell-version"></div>`;

@@ -3,6 +3,10 @@ import { devLog } from './devlog';
 import { registerSW } from 'virtual:pwa-register';
 import { startApp, currentLang, STRINGS, displayString } from './app';
 import { setVersionChangeHandler } from './db';
+import { initFontSize } from './fontsize';
+
+// Apply the saved reader font size before the first render (Run F part 3).
+initFontSize();
 
 /**
  * src/main.ts — entry point.

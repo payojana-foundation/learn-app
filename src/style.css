@@ -126,7 +126,14 @@
 
 * { box-sizing: border-box; }
 html, body { background: var(--bg); color: var(--ink); }
-body { font-family: var(--f-km); line-height: 1.75; font-size: 16px; margin: 0; }
+/* Reader font size (Run F part 3): <html data-fontsize="1|2|3|4">, set from
+   localStorage 'fontsize' in src/fontsize.ts. Size 1 (default) is 18px, then
+   +2px per step up to 24px. All other font sizes are rem, so they follow. */
+html { font-size: 18px; }
+html[data-fontsize="2"] { font-size: 20px; }
+html[data-fontsize="3"] { font-size: 22px; }
+html[data-fontsize="4"] { font-size: 24px; }
+body { font-family: var(--f-km); line-height: 1.75; font-size: 1rem; margin: 0; }
 html[data-lang="en"] body { font-family: var(--f-en); }
 button { font: inherit; color: inherit; cursor: pointer; }
 a { color: var(--ink); }
@@ -142,6 +149,12 @@ a { color: var(--ink); }
 .lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; font-size: 0.8rem; }
 .lang button { background: none; border: 0; padding: 3px 10px; }
 .lang button[aria-pressed="true"] { background: var(--ink); color: var(--on-ink); }
+.fsz { align-items: stretch; }
+.fsz button { font-family: var(--f-ui); line-height: 1.6; min-width: 34px; }
+.fsz button:nth-child(1) { font-size: 0.8em; }
+.fsz button:nth-child(2) { font-size: 0.95em; }
+.fsz button:nth-child(3) { font-size: 1.1em; }
+.fsz button:nth-child(4) { font-size: 1.25em; }
 
 #app-main { padding-block: 18px 170px; }
 h1, h2, h3 { font-family: var(--f-display); font-weight: 400; line-height: 1.55; margin: 0; }
@@ -191,7 +204,7 @@ section + section { margin-top: 28px; }
 .les .n { font: 0.8rem var(--f-ui); color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
 .les .tt { min-width: 0; overflow-wrap: anywhere; line-height: 1.55; font-size: 0.92rem; }
 .les .cur { background: var(--hl); }
-.tick { width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid var(--line); display: grid; place-items: center; font-size: 11px; }
+.tick { width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid var(--line); display: grid; place-items: center; font-size: 0.6875rem; }
 .tick.on { background: var(--done); border-color: var(--done); color: var(--bg); }
 .mic { font: 0.72rem var(--f-ui); color: var(--muted); white-space: nowrap; }
 .player { background: var(--chrome); color: var(--chrome-ink); border-radius: 10px; padding: 16px; display: flex; flex-direction: column; gap: 12px; font-family: var(--f-ui); }
