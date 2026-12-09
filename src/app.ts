@@ -881,7 +881,7 @@ async function doImport(file: File): Promise<void> {
 function updateHeader(): void {
   const header = $('#app-header');
   if (!header) return;
-  header.innerHTML = `<div class="hin"><button class="brand" data-nav="home">${state.lang === 'km' ? 'ថ្នាក់សិក្សា · Learn' : 'Learn · ថ្នាក់សិក្សា'}<small>84000.DIGITAL</small></button>
+  header.innerHTML = `<div class="hin"><button class="brand" data-nav="home"><img class="app-logo" src="/brand/khleangdhamma-logo-full.png" alt="ឃ្លាំងធម៌ ឌីជីថល" style="height:36px;width:auto;display:block"><small>84000.DIGITAL</small></button>
   <span class="lang" role="group" aria-label="Language"><button data-setlang="km" aria-pressed="${state.lang === 'km'}">ខ្មែរ</button><button data-setlang="en" aria-pressed="${state.lang === 'en'}">EN</button></span></div>`;
 }
 

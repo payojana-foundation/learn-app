@@ -29,7 +29,7 @@ export interface Str {
 
 /** All interface strings (from the mockup STR table). Keys are stable ids. */
 export const STRINGS = {
-  APP_NAME: { km: 'ថ្នាក់សិក្សា', en: 'Learn' },
+  APP_NAME: { km: 'ឃ្លាំងធម៌ ឌីជីថល', en: 'Learn' },
   TAGLINE: {
     km: 'រៀនព្រះធម៌ពីលោកគ្រូ — ស្តាប់ មើល និងតាមដានការសិក្សារបស់អ្នក',
     en: 'Learn the Dhamma from teachers — listen, watch, and track your study',
