@@ -137,6 +137,7 @@ a { color: var(--ink); }
 #app-header { position: sticky; top: 0; z-index: 20; background: var(--bar); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 #app-header .hin { display: flex; align-items: center; gap: 10px; padding-block: 8px; }
 .brand { font-family: var(--f-display); font-size: 1rem; line-height: 1.4; flex: 1; min-width: 0; cursor: pointer; background: none; border: 0; text-align: left; padding: 0; }
+.app-wordmark { display: block; font-size: 1.15rem; line-height: 36px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .brand small { font-family: var(--f-ui); font-size: 0.72rem; color: var(--muted); display: block; letter-spacing: 0.06em; }
 .lang { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; font-size: 0.8rem; }
 .lang button { background: none; border: 0; padding: 3px 10px; }
