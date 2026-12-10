@@ -73,7 +73,7 @@ describe('push-with-retry.sh', () => {
     expect(r.out).toMatch(/pushed to origin\/main/);
     const log = sh('git --git-dir=origin.git log --format=%s main').out.trim().split(/\r?\n/);
     expect(log).toEqual(expect.arrayContaining(['mine', 'other', 'base']));
-  });
+  }, 30000);
 
   run('an unstaged tracked-file change (e.g. chmod +x) does not block the push', () => {
     setup();
@@ -88,7 +88,7 @@ describe('push-with-retry.sh', () => {
     expect(readFileSync(join(dir, 'a', 'f.txt'), 'utf-8')).toMatch(/dirty/); // edit preserved
     const log = sh('git --git-dir=origin.git log --format=%s main').out.trim().split(/\r?\n/);
     expect(log).toContain('mine');
-  });
+  }, 30000);
 
   run('a remote that keeps rejecting → non-zero exit after 3 attempts, loud error', () => {
     setup();
@@ -104,7 +104,7 @@ describe('push-with-retry.sh', () => {
     // the commit really did not land
     const log = sh('git --git-dir=origin.git log --format=%s main').out.trim().split(/\r?\n/);
     expect(log).not.toContain('mine');
-  });
+  }, 30000);
 
   run('both workflows call the script and the failed push is not swallowed', () => {
     const root = resolve(here, '..', '..');

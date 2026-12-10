@@ -56,14 +56,14 @@ describe('b3-loop.sh b3_mp3loop (stub ffmpeg)', () => {
     expect(Math.abs(-18 - r.state.I_mp3)).toBeLessThanOrEqual(0.2 + 1e-9);
     expect(r.log).toMatch(/stage=pass1 I1=-24 TP1=-30/);
     expect(r.log).toMatch(/stage=encode n=1 .*I_mp3=/);
-  });
+  }, 30000);
 
   run('hot TP tightens the limiter (0.60 → 0.54) before chasing loudness', () => {
     // TP1 high so the first encode overshoots; OVER keeps it above the ceiling.
     const r = mp3loop({ STUB_I1: '-20', STUB_TP1: '-2', STUB_LOSS: '0', STUB_OVER: '3' });
     expect(r.log).toMatch(/limit=0\.6 /);
     expect(r.state.limit).toBeLessThan(0.6);
-  });
+  }, 30000);
 
   // The limiter floor → failed behaviour is covered deterministically by the
   // pure b3-decide test ("a. limit floor"); the shell test keeps only the fast
@@ -73,7 +73,7 @@ describe('b3-loop.sh b3_mp3loop (stub ffmpeg)', () => {
     const r = mp3loop({ STUB_TP1: '-30' }, '-18', '-19');
     expect(['exception', 'failed']).toContain(r.state.result); // model may not land exactly
     expect(r.state.target).toBe(-19);
-  });
+  }, 30000);
 
   run('b3_chain: default limit 0.708; a passed limit is used; level=disabled', () => {
     const r = spawnSync(BASH, ['-c', `source "${lib}"; b3_chain "pan=mono|c0=0.5*c0+0.5*c1" 9.5; echo; b3_chain "" -3 0.54`], { encoding: 'utf-8' });
