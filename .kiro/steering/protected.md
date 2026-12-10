@@ -121,7 +121,9 @@ Contract tests for these lines live in `src/contracts/__tests__/`.
   built by Learn from the UUID (strict uuid-v4 pattern; the team's pasted HTML is never
   injected), and load `https://killerplayer.com/watch/embed.js` once (fixed constant in
   `src/config.ts`). `public/_headers`: `frame-src https://killerplayer.com; script-src 'self'
-  https://killerplayer.com`. No other host is framed or scripted; no iframe on any other page;
+  https://killerplayer.com https://static.cloudflareinsights.com` (the Cloudflare
+  analytics beacon script; changed by bk decision, 2026-12-09). No other host is framed
+  or scripted; no iframe on any other page;
   the tap stops the R2 player; no download."
   (`KP_PLAYLIST_BASE`/`KP_HELPER_SRC`, `src/config.ts`; `buildKpFrame`/`ensureKpHelper`,
   `src/ui/kp.ts`; `mountKp`/`stopR2`, `src/app.ts`; contract
@@ -136,7 +138,8 @@ Contract tests for these lines live in `src/contracts/__tests__/`.
   (an R2-key `thumbnail_link` overrides); the position carries over; leaving the
   lesson in Watch returns to Listen so the mini player and lock screen keep the
   audio. No lesson page renders an iframe, embed container or outside link;
-  `public/_headers` frames and scripts no host but KillerPlayer (above). A lesson with no
+  `public/_headers` frames no host but KillerPlayer and scripts no host but KillerPlayer and
+  static.cloudflareinsights.com (above). A lesson with no
   media shows an offline/needs-internet notice. Only one player at a time. No
   download button. `videoLookup`/`buildFromMaster`, `scripts/build-courses.mjs`;
   `lessonView`, `src/ui/views.ts`; `mountPlayerIfR2`/`switchMode`/
