@@ -39,7 +39,7 @@
     "yt-pl-PLCmznkObD5Rw": {
       "file": "partners/yt-pl-PLCmznkObD5Rw.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "cc0eb179d5e6fba0227f1fd5e74ee81e2ff0cf796577aa724e131eb9e3901bc4"
+      "sha256": "8ed5022a01d2023c05eee8e0a5218c07d68861a05e51eb677a34466a3bd82582"
     },
     "yt-pl-PLVvR8VVJUXc4": {
       "file": "partners/yt-pl-PLVvR8VVJUXc4.json",
@@ -49,7 +49,7 @@
     "yt-pl-PLFovdIRaMh1s": {
       "file": "partners/yt-pl-PLFovdIRaMh1s.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "66addf6eb79c7e31e93874d9e48eef17a60561f3f7e5ccaf982b0050e53b6a7b"
+      "sha256": "37da6299d0d15d85b784c9165c24e01b7db66d6a7aa5591f39fdde2c1fa8552b"
     },
     "yt-pl-PLXXDdk8UVV30": {
       "file": "partners/yt-pl-PLXXDdk8UVV30.json",
@@ -69,7 +69,7 @@
     "yt-pl-PLc4-VLHiWcRuNr7nIuDRTwozbOT48AdP_": {
       "file": "partners/yt-pl-PLc4-VLHiWcRuNr7nIuDRTwozbOT48AdP_.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "1705a65ef5147f8041654264d36407147eddea48acdf601060cb2a7e444f7e39"
+      "sha256": "7724b359ed12c739b0a203c2a85483f75c0b30945365f2fbdc4d2e94d71a12c8"
     },
     "yt-pl-PLc4-VLHiWcRtFLP8ubxD-1mp8bZ-M7O-F": {
       "file": "partners/yt-pl-PLc4-VLHiWcRtFLP8ubxD-1mp8bZ-M7O-F.json",
@@ -84,7 +84,7 @@
     "yt-pl-PLc4-VLHiWcRu5CE0YnKH236YnRT-espGS": {
       "file": "partners/yt-pl-PLc4-VLHiWcRu5CE0YnKH236YnRT-espGS.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "f952fb7caef1787bc4684ad665945de34ff3f2d2689a10de991f7f105b26b93f"
+      "sha256": "10eb62052b7b6295cd9aee1f29f3cfbb602cb6925dfd98745869d9dac203b70f"
     },
     "yt-pl-PLc4-VLHiWcRu_40p9iZyTnvU1hMAw6Z7Z": {
       "file": "partners/yt-pl-PLc4-VLHiWcRu_40p9iZyTnvU1hMAw6Z7Z.json",
@@ -554,7 +554,7 @@
     "catalog": {
       "file": "catalog.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "0f6e1e720418df15593f6b6c49051d63ff7036d7090316f49f4cb78ec80c960d"
+      "sha256": "01403295f3942a65f338bc6477324a98520cc697842babc7e4a39f8e4b1fc7b5"
     },
     "teachers": {
       "file": "teachers.json",
