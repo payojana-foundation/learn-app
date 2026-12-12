@@ -49,7 +49,7 @@
     "yt-pl-PLFovdIRaMh1s": {
       "file": "partners/yt-pl-PLFovdIRaMh1s.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "37da6299d0d15d85b784c9165c24e01b7db66d6a7aa5591f39fdde2c1fa8552b"
+      "sha256": "ac08beeb1942d6eee6863729e69f7c0e801e219acf9959a59b763e08688c7959"
     },
     "yt-pl-PLXXDdk8UVV30": {
       "file": "partners/yt-pl-PLXXDdk8UVV30.json",
@@ -554,7 +554,7 @@
     "catalog": {
       "file": "catalog.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "01403295f3942a65f338bc6477324a98520cc697842babc7e4a39f8e4b1fc7b5"
+      "sha256": "59871211e652f1ce8447a90d8b43292aee380bd77c6d7c11fc5f588770e6e4a3"
     },
     "teachers": {
       "file": "teachers.json",
