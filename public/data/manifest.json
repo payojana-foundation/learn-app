@@ -39,12 +39,12 @@
     "yt-pl-PLCmznkObD5Rw": {
       "file": "partners/yt-pl-PLCmznkObD5Rw.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "8ed5022a01d2023c05eee8e0a5218c07d68861a05e51eb677a34466a3bd82582"
+      "sha256": "9b988dc29d5c35b7f9388e0f769aaf9c3f435f85745aae37e7eafd4522720a58"
     },
     "yt-pl-PLVvR8VVJUXc4": {
       "file": "partners/yt-pl-PLVvR8VVJUXc4.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "e666951a7b874635989b70dd16a8df3a469680d56a5f9541047caaad1cd18cb4"
+      "sha256": "aad27c19823f2e949039de6610ad4f38ce8a22cf930d03ba1f30ff40bdd438dc"
     },
     "yt-pl-PLFovdIRaMh1s": {
       "file": "partners/yt-pl-PLFovdIRaMh1s.json",
@@ -54,7 +54,7 @@
     "yt-pl-PLXXDdk8UVV30": {
       "file": "partners/yt-pl-PLXXDdk8UVV30.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "aa94b4cfea6d68d5c8d484a634ca9c69e998312b478666d360a03140db3d07f5"
+      "sha256": "566ee8df2a8c63c48dacb38824a2c69ecd70592e9be51f71bfa1b5a2b43d73d0"
     },
     "yt-pl-PLc4-VLHiWcRvyyt9g6vO2ud4ppXU6EaGf": {
       "file": "partners/yt-pl-PLc4-VLHiWcRvyyt9g6vO2ud4ppXU6EaGf.json",
@@ -74,7 +74,7 @@
     "yt-pl-PLc4-VLHiWcRtFLP8ubxD-1mp8bZ-M7O-F": {
       "file": "partners/yt-pl-PLc4-VLHiWcRtFLP8ubxD-1mp8bZ-M7O-F.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "ec39cbc4a3380565bf41c5ed9d692232a373674a7583bdcf41f4f6b5088a32c1"
+      "sha256": "7ae807b3a19ba4f971a1981faddde38c6766d140804ff335f2e283f863a29dc5"
     },
     "yt-pl-PLc4-VLHiWcRu2reeA1ceWgjyr0z6HCHhr": {
       "file": "partners/yt-pl-PLc4-VLHiWcRu2reeA1ceWgjyr0z6HCHhr.json",
@@ -554,7 +554,7 @@
     "catalog": {
       "file": "catalog.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "1e6064a7b5e3661149b50c452590728693cf13cb23856a36ea94ca40b65665a3"
+      "sha256": "4ad4d9cc526aa92be9f7be82a0068955542168b76c0179bb02ae010bd21904b4"
     },
     "teachers": {
       "file": "teachers.json",
