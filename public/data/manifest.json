@@ -39,7 +39,7 @@
     "yt-pl-PLCmznkObD5Rw": {
       "file": "partners/yt-pl-PLCmznkObD5Rw.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "9b988dc29d5c35b7f9388e0f769aaf9c3f435f85745aae37e7eafd4522720a58"
+      "sha256": "73b24cb3f134fceae79ccd584450e908bc118bef5174a6729bde3e74b8e19965"
     },
     "yt-pl-PLVvR8VVJUXc4": {
       "file": "partners/yt-pl-PLVvR8VVJUXc4.json",
@@ -49,7 +49,7 @@
     "yt-pl-PLFovdIRaMh1s": {
       "file": "partners/yt-pl-PLFovdIRaMh1s.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "ac08beeb1942d6eee6863729e69f7c0e801e219acf9959a59b763e08688c7959"
+      "sha256": "a16a9097e9f1525e6431653978e3915aabe765cb2ef5c4399b439441a770f2d1"
     },
     "yt-pl-PLXXDdk8UVV30": {
       "file": "partners/yt-pl-PLXXDdk8UVV30.json",
@@ -124,7 +124,7 @@
     "yt-pl-PLc4-VLHiWcRvNFYBl35lSgAKhkUXKa_CQ": {
       "file": "partners/yt-pl-PLc4-VLHiWcRvNFYBl35lSgAKhkUXKa_CQ.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "68315228c02c3bacfbfdc06bd47ef0e113600bad986c277249eae30538c03a9a"
+      "sha256": "1894453b93559ff13591d13db52c3a35b400bfbca7b78936c81ca0f98af3f66b"
     },
     "yt-pl-PLc4-VLHiWcRt-ic-nozz0YfOhQ9ZP0HH-": {
       "file": "partners/yt-pl-PLc4-VLHiWcRt-ic-nozz0YfOhQ9ZP0HH-.json",
@@ -554,7 +554,7 @@
     "catalog": {
       "file": "catalog.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "4ad4d9cc526aa92be9f7be82a0068955542168b76c0179bb02ae010bd21904b4"
+      "sha256": "50d082f5032674f1933c3c46453de4d87b36c9d3d54975d506f3bdc1953a24e2"
     },
     "teachers": {
       "file": "teachers.json",
