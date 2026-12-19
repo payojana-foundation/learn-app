@@ -15,6 +15,7 @@ import type { Catalog, CatalogCourse, Course, Lesson, Teacher } from '../data/ca
 import type { LessonProgress } from '../db';
 import { guideLineHtml, branchPanelHtml, leafMarkHtml, type CompanionCtx } from './companion';
 import { feedbackHtml } from './feedback';
+import { LIBRARY_PUBLIC } from '../config';
 
 /** Lesson page media mode (P-14, 15 Nov): Listen (default) or Watch (R2 video). */
 export type MediaMode = 'listen' | 'watch';
@@ -275,7 +276,7 @@ export function searchView(
         ${teachers.length ? `<section><div class="sechead"><h2>${t('TEACHERS', lang)}</h2></div><ul class="res">${teachers.map((tc) => `<li><button data-nav="teacher" data-slug="${esc(tc.slug)}">${hl(tc.name_km)}</button></li>`).join('')}</ul></section>` : ''}
         ${courseBundles.length ? `<section><div class="sechead"><h2>${t('COURSES', lang)}</h2></div><ul class="res">${courseBundles.map(({ course: c }) => `<li><button data-nav="course" data-id="${c.id}">${hl(lang === 'en' && c.title_en ? c.title_en : c.title_km)}<span class="muted small">${esc(teacherBySlug.get(c.teacher_slug)?.name_km ?? '')} · ${num(c.lesson_count, lang)} ${t('LESSONS', lang)}</span></button></li>`).join('')}</ul></section>` : ''}
         ${lessonHits.length ? `<section><div class="sechead"><h2>${t('LESSONS', lang)}</h2></div><ul class="res">${lessonHits.map((h) => `<li><button data-nav="lesson" data-id="${h.course.id}" data-lesson="${esc(h.lessonId)}">${hl(h.title)}<span class="muted small">${esc(h.course.title_km)}</span></button></li>`).join('')}</ul></section>` : ''}${partner.count ? partner.html(hl) : ''}`
-      : `<div class="empty stack"><span>${t('NO_RESULT', lang)}</span><span>${t('TRY_THIS', lang)}</span><div class="row" style="justify-content:center"><a class="btn ghost sm" data-handoff="vacana" target="_blank" rel="noopener">Vacana ↗</a><a class="btn ghost sm" data-handoff="library" target="_blank" rel="noopener">Library · បណ្ណាល័យ ↗</a></div></div>`;
+      : `<div class="empty stack"><span>${t('NO_RESULT', lang)}</span><span>${t('TRY_THIS', lang)}</span>${searchHandoffHtml(lang)}</div>`;
   }
   void catalog;
   return `<h1>${t('TAB_SEARCH', lang)}</h1><form class="search" data-form="search" style="margin:12px 0"><input name="q" type="search" value="${esc(q)}" placeholder="${t('FIND', lang)}" aria-label="${t('TAB_SEARCH', lang)}"></form>${body}`;
@@ -344,15 +345,31 @@ export function myView(
   return `<h1>${t('TAB_MY', lang)}</h1>${branchPanelHtml(companion)}<div class="tabs" style="margin:12px 0">${tabs.map(([k, n]) => `<button data-mtab="${k}" aria-pressed="${tab === k}">${n}</button>`).join('')}</div><div class="stack">${b || `<div class="empty">${t('NOTHING', lang)}</div>`}</div>`;
 }
 
-export function moreView(lang: Lang, fontSize: FontSize = '1'): string {
-  const apps: [string, string | null, string][] = [
-    ['Vacana', 'vacana', lang === 'km' ? 'កំពុងសាកល្បង' : 'In testing'],
-    ['Library · បណ្ណាល័យ', 'library', lang === 'km' ? 'កំពុងសាកល្បង' : 'In testing'],
-  ];
+/**
+ * P-16 (change protected: P-16, 19 Dec): the hand-off links under a search with no result.
+ * Pitaka always; Library only while `LIBRARY_PUBLIC` is true. PURE; the flag is a parameter
+ * so a test can set it.
+ */
+export function searchHandoffHtml(lang: Lang, libraryPublic: boolean = LIBRARY_PUBLIC): string {
+  const links = [`<a class="btn ghost sm" data-handoff="pitaka" target="_blank" rel="noopener">${t('PITAKA', lang)} ↗</a>`];
+  if (libraryPublic) links.push('<a class="btn ghost sm" data-handoff="library" target="_blank" rel="noopener">Library · បណ្ណាល័យ ↗</a>');
+  return `<div class="row" style="justify-content:center">${links.join('')}</div>`;
+}
+
+/** P-16: the rows of the More «កម្មវិធី» list. Pitaka has no subtitle; Library only when public. */
+export function appsRowsHtml(lang: Lang, libraryPublic: boolean = LIBRARY_PUBLIC): string {
+  const rows = [`<a data-handoff="pitaka" target="_blank" rel="noopener"><span>${t('PITAKA', lang)}</span><span class="muted small">↗</span></a>`];
+  if (libraryPublic) {
+    rows.push(
+      `<a data-handoff="library" target="_blank" rel="noopener"><span>Library · បណ្ណាល័យ</span><span class="muted small">${lang === 'km' ? 'កំពុងសាកល្បង' : 'In testing'} ↗</span></a>`,
+    );
+  }
+  return rows.join('');
+}
+
+export function moreView(lang: Lang, fontSize: FontSize = '1', libraryPublic: boolean = LIBRARY_PUBLIC): string {
   return `<h1>${t('TAB_MORE', lang)}</h1>
-  <section style="margin-top:14px"><div class="sechead"><h2>${t('APPS', lang)}</h2></div><div class="list">${apps
-    .map(([n, h, s]) => `<a data-handoff="${h}" target="_blank" rel="noopener"><span>${n}</span><span class="muted small">${s} ↗</span></a>`)
-    .join('')}</div></section>
+  <section style="margin-top:14px"><div class="sechead"><h2>${t('APPS', lang)}</h2></div><div class="list">${appsRowsHtml(lang, libraryPublic)}</div></section>
   <section><div class="sechead"><h2>${t('TAB_MY', lang)}</h2></div><div class="list">
   <button data-export><span>${t('EXPORT', lang)}</span><span>⭳</span></button>
   <label class="list-import"><span>${t('IMPORT', lang)}</span><input type="file" accept="application/json" data-import hidden><span>⭱</span></label></div></section>

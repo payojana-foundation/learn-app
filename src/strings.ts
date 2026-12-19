@@ -71,6 +71,9 @@ export const STRINGS = {
   NO_RESULT: { km: 'រកមិនឃើញក្នុងថ្នាក់សិក្សាទេ។', en: 'No match in Learn.' },
   TRY_THIS: { km: 'ស្វែងរកក្នុងកម្មវិធីផ្សេង៖', en: 'Try another app:' },
   APPS: { km: 'កម្មវិធី', en: 'Apps' },
+  // P-16 (change protected: P-16, 19 Dec): the Pitaka app name. km from the coordinator's prompt;
+  // en written for it, [VERIFY]. "Vacana" is shown in neither language.
+  PITAKA: { km: 'បិដក ឌីជីថល', en: '[VERIFY] Pitaka Digital' },
   ABOUT: { km: 'អំពីយើង', en: 'About' },
   FEEDBACK: { km: 'ផ្ដល់មតិ', en: 'Send feedback' },
   // bulk-10 item 4: feedback form in More (same design as the Pitaka report form, APP-25).

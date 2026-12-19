@@ -11,7 +11,7 @@ declare const __BUILD_DATE__: string;
 
 interface ImportMetaEnv {
   readonly VITE_MEDIA_BASE_URL?: string;
-  readonly VITE_VACANA_BASE_URL?: string;
+  readonly VITE_PITAKA_BASE_URL?: string;
   readonly VITE_LIBRARY_BASE_URL?: string;
 }
 

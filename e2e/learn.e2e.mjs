@@ -193,8 +193,12 @@ async function run() {
     // 7. No-result search shows hand-off links.
     await page.goto(`${BASE}/search?q=zzzxxxnohit`, { waitUntil: 'networkidle' });
     await page.waitForSelector('#app-main');
-    const handoff = await page.locator('[data-handoff]').count();
-    handoff >= 2 ? ok('hand-off links to Vacana + Library shown') : fail('hand-off links missing');
+    // P-16 (change protected: P-16, 19 Dec): Pitaka only while LIBRARY_PUBLIC is false; no "Vacana".
+    const handoffKinds = await page.locator('[data-handoff]').evaluateAll((els) => els.map((e) => e.getAttribute('data-handoff')));
+    const bodyText = await page.locator('body').innerText();
+    handoffKinds.includes('pitaka') && !handoffKinds.includes('library') && !/vacan/i.test(bodyText)
+      ? ok('hand-off link to Pitaka shown; no Library link, no "Vacana"')
+      : fail(`hand-off links wrong: ${handoffKinds.join(',')}`);
 
     // 8. Language switch keeps the page (stay on search).
     await page.goto(`${BASE}/courses/c080`, { waitUntil: 'networkidle' });
