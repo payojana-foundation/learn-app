@@ -87,6 +87,8 @@ export const STRINGS = {
   LISTEN: { km: '[VERIFY] ស្ដាប់', en: 'Listen' },
   WATCH: { km: '[VERIFY] មើល', en: 'Watch' },
   VIDEO: { km: '[VERIFY] វីដេអូ', en: 'video' },
+  // bulk-10 item 2: course card audio tag; km from the coordinator's prompt.
+  AUDIO: { km: 'សំឡេង', en: 'audio' },
   MEDIA_MODE: { km: '[VERIFY] ស្ដាប់ ឬ មើល', en: 'Listen or watch' },
   RESULTS: { km: 'លទ្ធផល', en: 'results' },
   NO_TITLE: { km: 'គ្មានចំណងជើង', en: 'no title' },

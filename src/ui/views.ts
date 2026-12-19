@@ -49,10 +49,9 @@ function teacherName(teacher: Teacher | undefined, lang: Lang): string {
 export function courseCard(c: CatalogCourse, teacher: Teacher | undefined, progress: ProgressMap, lang: Lang, mark = ''): string {
   const p = pctOf(progress, c);
   const hasA = c.media_kinds.includes('r2');
-  const isR2 = c.media_kinds.includes('r2');
   return `<button class="card" data-nav="course" data-id="${c.id}"><span class="t">${mark}${esc(courseTitle(c, lang))}</span>
   <span class="muted small">${teacherName(teacher, lang)}</span>
-  <span class="meta"><span>${num(c.lesson_count, lang)} ${t('LESSONS', lang)}</span>${hasA ? '<span>♪ audio</span>' : ''}${isR2 ? '<span>R2</span>' : ''}${c.has_video ? `<span class="vmark">▶ ${t('VIDEO', lang)}</span>` : ''}${c.ongoing ? `<span class="ongoing">${t('ONGOING', lang)}</span>` : ''}</span>
+  <span class="meta"><span>${num(c.lesson_count, lang)} ${t('LESSONS', lang)}</span>${hasA ? `<span>♪ ${t('AUDIO', lang)}</span>` : ''}${c.has_video ? `<span class="vmark">▶ ${t('VIDEO', lang)}</span>` : ''}${c.ongoing ? `<span class="ongoing">${t('ONGOING', lang)}</span>` : ''}</span>
   ${p ? `<span class="pbar"><i style="width:${p}%"></i></span><span class="meta">${num(p, lang)}% ${t('DONE', lang)}</span>` : ''}</button>`;
 }
 
