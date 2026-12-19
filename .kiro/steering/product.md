@@ -23,8 +23,9 @@ It is a sibling of the Vacanā reader and the Library; each is its own app under
 - Media kinds: `r2` (own audio player), `acast`/`youtube`/`drive` (embeds).
 - Keep progress, saved courses/lessons, history, and notes locally (IndexedDB),
   with an Export/Import backup.
-- On-device search over courses, lessons, and teachers; hand-off links to
-  Vacanā and Library when there is no result here.
+- On-device search over courses, lessons, and teachers; when there is no result here, a
+  hand-off link to Pitaka (km «បិដក ឌីជីថល») and a Library link only while `LIBRARY_PUBLIC` is
+  true (P-16). The same two apps are the rows of the More «កម្មវិធី» list.
 - Streaming only. No download button in v1.
 
 ## Not in v1 (do not build without asking)

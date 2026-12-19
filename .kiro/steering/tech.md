@@ -58,7 +58,7 @@ These decisions are settled. Do not redesign them. If one blocks you, stop and e
 ## Storage and addresses
 - Browser storage belongs to the origin. Production origin:
   `https://learn.84000.digital`. Data saved on the production origin is not
-  visible on any other origin. All external base URLs (media, Vacanā, Library)
+  visible on any other origin. All external base URLs (media, Pitaka, Library)
   are single config values set at build time (`src/config.ts`), NEVER derived
   from `location`.
 - Saved user data stores only stable references: course id and lesson number.
@@ -76,7 +76,10 @@ These decisions are settled. Do not redesign them. If one blocks you, stop and e
 - Compare against a cleaned copy: remove U+200B from query and text. Display the
   original unchanged.
 - Substring match over courses, lessons, and teachers, on-device.
-- When there is no result, offer hand-off links to Vacanā and Library.
+- When there is no result, offer a hand-off link to Pitaka (km «បិដក ឌីជីថល», en "Pitaka Digital";
+  never "Vacana" in the UI) and a Library link only while `LIBRARY_PUBLIC` is true (P-16). The More
+  «កម្មវិធី» list follows the same rule. `PITAKA_BASE_URL` falls back to
+  `https://pitaka.84000.digital`; `LIBRARY_PUBLIC` is a literal in `src/config.ts`, no env var.
 
 ## Media
 - See media.md. Play only the source named in the lesson's media object; never
