@@ -104,9 +104,9 @@ export const STRINGS = {
     en: 'These leaves are kept only on this device. Clearing your browser data removes them. Use {exportLabel} to keep a copy.',
   },
   // Bulk 10 partner classes (YouTube). en from docs/specs/kiro-bulk-10-partner-courses.md where
-  // given; every km here is the placeholder "DRAFT – needs reviewer approval" (no Khmer invented).
+  // given. PARTNER_CLASSES km 'ថ្នាក់' from the coordinator's bulk-10 prompt (Dec 2026).
   PARTNERS: { km: 'ថ្នាក់ពីដៃគូ', en: 'Partners' },
-  PARTNER_CLASSES: { km: 'DRAFT – needs reviewer approval', en: 'Partner classes' },
+  PARTNER_CLASSES: { km: 'ថ្នាក់', en: 'Partner classes' },
   PARTNER_LABEL: { km: 'ពី YouTube · ត្រូវការអ៊ីនធឺណិត', en: 'from YouTube, needs internet' },
   PARTNER_PLAY: { km: 'ចាក់ស្តាប់', en: 'Play the class' },
   PARTNER_STARTED: { km: 'បានចាប់ផ្តើមរួច', en: 'Started' },

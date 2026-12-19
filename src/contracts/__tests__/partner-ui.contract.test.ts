@@ -7,6 +7,7 @@ import { parseRoute, routePath, tabForRoute } from '../../router';
 import { partnerData, isPartnerClassFile, classSearchTexts, partnerTeacherSlugs, EMPTY_PARTNERS } from '../../data/partners';
 import { partnerClassView, partnersView, partnerView, partnerSearchHits } from '../../ui/partners';
 import { courseView, teacherView, searchView, myView } from '../../ui/views';
+import { STRINGS } from '../../strings';
 import { sha256Hex, loadFile } from '../../data/loader';
 import { resetDbForTests, getDataFile } from '../../db';
 import type { Catalog, Course, Teacher } from '../../data/catalog';
@@ -115,10 +116,12 @@ describe('P-11 partner class page exemption; own course page unchanged', () => {
 
 describe('partner list, partner page, teacher page, search, My Learning', () => {
   const d = partnerData(ON());
-  it('names exactly as stored; km shows the DRAFT placeholder labels', () => {
+  it('names exactly as stored; km shows the approved class label', () => {
     expect(partnersView(d, TB, 'km')).toContain('partner km placeholder');
     expect(partnersView(d, TB, 'en')).toContain('partner en placeholder');
-    expect(partnerView(PARTNER, d, TB, 'km', {})).toContain('DRAFT – needs reviewer approval');
+    const km = partnerView(PARTNER, d, TB, 'km', {});
+    expect(km).not.toContain('DRAFT');
+    expect(km).toContain(STRINGS.PARTNER_CLASSES.km);
     expect(partnerView(PARTNER, d, TB, 'en', {})).toContain('data-nav="pclass"');
   });
   it('teacher page lists partner classes; with none the page is as before', () => {
