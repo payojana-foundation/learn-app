@@ -241,6 +241,13 @@ mark { background: var(--hl); color: inherit; }
 .list > * { display: flex; justify-content: space-between; gap: 10px; align-items: center; padding: 12px 14px; background: none; border: 0; text-align: left; width: 100%; }
 .list > * + * { border-top: 1px solid var(--line); }
 .list-import { cursor: pointer; }
+/* bulk-10 item 4: feedback form under the «ផ្ដល់មតិ» row; full width, fits 320 px. */
+.fb { margin-top: 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); padding: 12px; }
+.fb[hidden], .fb [hidden] { display: none; }
+.fb input, .fb select { width: 100%; min-width: 0; min-height: 44px; font: inherit; color: var(--ink); background: var(--bg, transparent); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; }
+.fb textarea { background: var(--bg, transparent); }
+.fb .btn { align-self: flex-start; min-height: 44px; }
+.fb-status { margin: 0; }
 .tprof { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
 .tprof img { width: 104px; height: 104px; border-radius: 50%; object-fit: cover; border: 2px solid var(--line); }
 .bio { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px; white-space: pre-line; }
