@@ -33,16 +33,35 @@ export function resolveMediaBase(v: string | undefined): string {
 export const MEDIA_BASE_URL: string = resolveMediaBase(import.meta.env.VITE_MEDIA_BASE_URL);
 
 /**
- * The Vacanā app (`VITE_VACANA_BASE_URL`), e.g. https://vacana.84000.digital —
- * used for hand-off links when a search has no result here.
+ * The production Pitaka host. Committed here so a build with the Cloudflare variable
+ * missing can never produce an empty base: the Pitaka link must not disappear (P-16).
  */
-export const VACANA_BASE_URL: string = trimBase(import.meta.env.VITE_VACANA_BASE_URL);
+export const DEFAULT_PITAKA_BASE_URL = 'https://pitaka.84000.digital' as const;
+
+/** PURE: the Pitaka base - the build variable when set, else the committed default. */
+export function resolvePitakaBase(v: string | undefined): string {
+  return trimBase(v) || DEFAULT_PITAKA_BASE_URL;
+}
 
 /**
- * The Library app (`VITE_LIBRARY_BASE_URL`), e.g. https://library.84000.digital —
- * used for hand-off links when a search has no result here.
+ * The Pitaka app (`VITE_PITAKA_BASE_URL` overrides the committed default), e.g.
+ * https://pitaka.84000.digital. Used by the Pitaka row in More and the hand-off link when a
+ * search has no result here (P-16).
+ */
+export const PITAKA_BASE_URL: string = resolvePitakaBase(import.meta.env.VITE_PITAKA_BASE_URL);
+
+/**
+ * The Library app (`VITE_LIBRARY_BASE_URL`), e.g. https://library.84000.digital. Shown only
+ * while `LIBRARY_PUBLIC` is true.
  */
 export const LIBRARY_BASE_URL: string = trimBase(import.meta.env.VITE_LIBRARY_BASE_URL);
+
+/**
+ * Whether the Library app is public. `false` hides the Library row in More and the Library
+ * hand-off link on a search with no result (P-16). A literal constant, not an env var: the
+ * coordinator flips it in this file when Library opens.
+ */
+export const LIBRARY_PUBLIC: boolean = false;
 
 /**
  * Launch placeholders the coordinator fills (R5, bulk-03). All live here, in

@@ -22,7 +22,7 @@ RULE: if a task would change a P-line, STOP, change nothing, report the line. On
 - P-13 Progress saved only after resume-seek applied and while playing.
 - P-14 Own lessons play R2 only (audio; video if approved and switch on). Only KillerPlayer iframe on partner class pages after a tap. No download.
 - P-15 My Learning tabs and Export/Import backup; Import rejects `app` not `learn-app`.
-- P-16 Search strips U+200B from query and text, substring match, original shown; no result gives Vacana/Library links.
+- P-16 Search strips U+200B from query and text, substring match, original shown; no result gives a Pitaka link (km «បិដក ឌីជីថល»), plus Library only while `LIBRARY_PUBLIC`; same rule in the More «កម្មវិធី» list; "Vacana" nowhere in the UI.
 - P-17 Titles and names displayed exactly as stored (HTML-escaped only); empty title shows `no title`.
 - P-18 No scripture text anywhere.
 - P-19 Per-lesson release: shown only with APPROVED media in `media-manifest.json`; id guard; link change keeps old media live; partner-class rules.

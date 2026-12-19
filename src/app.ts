@@ -9,7 +9,7 @@
 
 import { initLang, setLang, type Lang } from './lang';
 import { setFontSize, currentFontSize } from './fontsize';
-import { VACANA_BASE_URL, LIBRARY_BASE_URL } from './config';
+import { PITAKA_BASE_URL, LIBRARY_BASE_URL } from './config';
 import { pathCourseIds, draftAllowed, startedCourseIds, courseCanFinish } from './data/companion';
 import type { CompanionCtx } from './ui/companion';
 import { t, STRINGS, displayString } from './strings';
@@ -643,7 +643,7 @@ function toast(msg: string): void {
 // ── Events ─────────────────────────────────────────────────────────────────
 
 function handoffUrl(which: string): string {
-  const base = which === 'vacana' ? VACANA_BASE_URL : LIBRARY_BASE_URL;
+  const base = which === 'pitaka' ? PITAKA_BASE_URL : LIBRARY_BASE_URL;
   return base + (state.lang === 'en' ? '?lang=en' : '');
 }
 

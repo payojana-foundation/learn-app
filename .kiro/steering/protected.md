@@ -160,9 +160,17 @@ Contract tests for these lines live in `src/contracts/__tests__/`.
   `src/db/index.ts`. [from part P4]
 - **P-16** On-device search over courses, lessons, and teachers: U+200B removed
   from both the query and the text (cleaned copy), substring match, the original
-  text displayed unchanged. No result → hand-off links to Vacanā and Library.
-  `cleanForSearch`, `src/format.ts`; `renderSearch`, `src/app.ts`;
-  `searchView`, `src/ui/views.ts`. [from part P4]
+  text displayed unchanged. No result → a hand-off link to Pitaka (label km «បិដក ឌីជីថល», en
+  "Pitaka Digital"; "Vacana" is shown nowhere in the UI) and, ONLY while `LIBRARY_PUBLIC` is true,
+  a Library link. The More «កម្មវិធី» list follows the same rule: a Pitaka row (no subtitle) and a
+  Library row only while `LIBRARY_PUBLIC` is true; the heading stays with one row. The Pitaka
+  address is `PITAKA_BASE_URL` (`VITE_PITAKA_BASE_URL`, falling back to
+  `https://pitaka.84000.digital` when empty); `LIBRARY_PUBLIC` is a literal `false` in
+  `src/config.ts`, no env var. `cleanForSearch`, `src/format.ts`; `renderSearch`,
+  `handoffUrl`, `src/app.ts`; `searchView`, `searchHandoffHtml`, `appsRowsHtml`, `moreView`,
+  `src/ui/views.ts`; `src/config.ts`. Contract: "P-16 search cleaning" and "P-16 hand-off links"
+  in `src/contracts/__tests__/screens.contract.test.ts`, `e2e/learn.e2e.mjs` (step 7).
+  [from part P4; hand-off changed 19 Dec (bulk-10 item 3), change protected: P-16]
 - **P-17** All course/lesson/teacher titles and names are displayed exactly as
   stored (escaped for HTML only, never retyped/translated/trimmed). An empty
   title shows the `no title` placeholder; `title_en` is used only when present.
