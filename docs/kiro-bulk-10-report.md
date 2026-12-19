@@ -10,7 +10,7 @@ The old 9 Dec `bulk-10` (= `c9e49a83`) had no commits of its own; its one uncomm
 |---|---|---|
 | 1 Partner cards label | `06c2880e` | done |
 | 2 Course card tags | `515b4c65` | done |
-| 3 Hand-off links (Pitaka, Library flag) | none | **STOPPED: touches P-16** |
+| 3 Hand-off links (Pitaka, Library flag) | see `git log` (change protected: P-16) | done |
 | 4 Feedback form in ផ្សេងៗ | `14eaf3cd` | done |
 | 5 Screenshots 390 px Khmer | `6687b089` | done |
 | Report | this commit | |
@@ -28,19 +28,61 @@ The old 9 Dec `bulk-10` (= `c9e49a83`) had no commits of its own; its one uncomm
 - New string `AUDIO` km `'សំឡេង'`, en `'audio'`. Video and ongoing tags unchanged.
 - New test `src/ui/course-card.test.ts`: red first (2 of 3 failed), then green.
 
-## 3. Hand-off links: STOPPED (P-16)
+## 3. Hand-off links (change protected: P-16, 19 Dec)
 
-P-16 reads: "No result → hand-off links to Vacanā and Library." Renaming Vacanā to
-«បិដក ឌីជីថល» and hiding Library behind `LIBRARY_PUBLIC` both change that line. Nothing in item 3
-was changed. To go ahead, send `change protected: P-16`. That commit will also update
-`protected.md` and add a P-16 contract test.
+Done on `bulk-10` (not merged to `main`).
 
-Cloudflare variables: **yes, they must change** once item 3 lands. The build reads
-`VITE_VACANA_BASE_URL` today. After the change:
-- add `VITE_PITAKA_BASE_URL` = `https://pitaka.84000.digital`;
-- add `VITE_LIBRARY_PUBLIC` = `true` only when Library should show (plus `VITE_LIBRARY_BASE_URL`);
-- remove `VITE_VACANA_BASE_URL`.
-Variables are read at build time, so a redeploy is needed after setting them.
+- `src/config.ts`: `VACANA_BASE_URL` and `VITE_VACANA_BASE_URL` are removed (also from
+  `vite-env.d.ts`, `.env.example`, `app.ts`). New `PITAKA_BASE_URL` reads `VITE_PITAKA_BASE_URL` and
+  falls back to `https://pitaka.84000.digital` when it is empty (`resolvePitakaBase`), so the link
+  cannot vanish if the Cloudflare variable is missing. New literal `LIBRARY_PUBLIC = false`, no env var.
+- `src/app.ts` `handoffUrl`: `'vacana'` → `'pitaka'`.
+- `src/strings.ts`: new `PITAKA`: km «បិដក ឌីជីថល», en `[VERIFY] Pitaka Digital` (marker stripped for display).
+- `src/ui/views.ts`: new `searchHandoffHtml` (search with no result) and `appsRowsHtml` (More «កម្មវិធី»
+  list). Pitaka always; Library link/row only while `LIBRARY_PUBLIC`. The Pitaka row has no subtitle
+  (no «កំពុងសាកល្បង»). The heading stays with one row. Both functions take the flag as a parameter so
+  tests can set it; the default is `LIBRARY_PUBLIC`.
+- `src/style.css`: `section + .rights { margin-top: 28px }`, the gap between the «ផ្ដល់មតិ» card and the
+  © line (measured 28 px, same as the 28 px between the other sections).
+- `protected.md` P-16, `core.md` line 25 and the P-16 contract test updated in the same commit.
+  New contract `P-16 hand-off links` (4 tests) in `src/contracts/__tests__/screens.contract.test.ts`.
+  The existing e2e check in `e2e/learn.e2e.mjs` step 7 (`handoff >= 2`) described the old behaviour; it
+  now asserts Pitaka present, Library absent, no "vacan" in the page text. No other test touched.
+- Not changed (still mention "Vacanā and Library" in prose): `.kiro/steering/tech.md` (Search) and
+  `.kiro/steering/product.md`. Say if you want them aligned.
+
+### Grep for Vacana / Vacanā / vacana. (case-insensitive `Vacan|vacana\.`)
+
+`dist/` (fresh build): **0 hits.** `src/`: **0 hits in UI strings.** Every hit:
+
+| file:line | what |
+|---|---|
+| `src/config.ts:84` | comment: "Pitaka report form (vacana-app APP-25)" |
+| `src/strings.ts:12` | comment: "kept from vacana-app" (release gate) |
+| `src/strings.ts:75` | comment on `PITAKA`: `"Vacana" is shown in neither language` |
+| `src/style.css:79` | comment: "same approach as vacana-app" |
+| `src/data/loader.ts:4` | comment: "adapted from vacana-app/src/data/loader.ts" |
+| `src/data/manifest.ts:12` | comment: "Adapted from vacana-app/src/data/manifest.ts" |
+| `src/ui/feedback.ts:4` | comment: "vacana-app myWordsPanel.ts, APP-25" |
+| `src/contracts/__tests__/partner-ui.contract.test.ts:137` | existing test: partner search must not contain "Vacana" |
+| `src/contracts/__tests__/screens.contract.test.ts:37` | existing test: backup with `app: 'vacana-app'` is rejected (P-15) |
+| `src/contracts/__tests__/screens.contract.test.ts:44,51,59,72,80` | new P-16 tests asserting "vacan" is absent |
+
+Cloudflare variables: **yes, change them.** Read at build time, so redeploy after setting.
+- add `VITE_PITAKA_BASE_URL` = `https://pitaka.84000.digital` (optional now: the same value is the committed default);
+- remove `VITE_VACANA_BASE_URL` (no longer read);
+- `VITE_LIBRARY_BASE_URL` stays; Library stays hidden until `LIBRARY_PUBLIC` is set to `true` in `src/config.ts`;
+  there is no `VITE_LIBRARY_PUBLIC`.
+
+### Matrix (More and search-no-result, real build)
+
+| width | light km | light en | dark km | dark en |
+|---|---|---|---|---|
+| 360 px | pass | pass | pass | pass |
+| 320 px | pass | pass | pass | pass |
+
+No horizontal scroll, focus visible, only the Pitaka link present in all 8. The no-result Pitaka
+button is 37 px tall (existing `.btn.sm` style, unchanged); the More row is 56 px.
 
 ## 4. Feedback form
 
@@ -84,8 +126,9 @@ The Operations script was not changed.
 `docs/screenshots/bulk-10/`:
 - `01-home-km-390.png`: Home with course cards (♪ សំឡេង, no R2) and the partner row
 - `02-partner-cards-km-390.png`: partner cards («៧ ថ្នាក់» …)
-- `03-search-no-result-km-390.png`: search with no result (still Vacana / Library: item 3 is stopped)
+- `03-search-no-result-km-390.png`: search with no result (redone after item 3: only «បិដក ឌីជីថល ↗»)
 - `04-more-feedback-open-km-390.png`: ផ្សេងៗ with the form open
+- `05-more-km-390.png`: ផ្សេងៗ scrolled to the bottom (one «កម្មវិធី» row, gap above the © line)
 
 ## Tests (last run, on `14eaf3cd` + screenshots)
 
@@ -106,9 +149,21 @@ The Operations script was not changed.
   - Treat `offline.e2e` as possibly flaky; re-run `npm run e2e` when no other e2e is running.
 - `npx wrangler deploy --dry-run`: ok.
 
+## Tests after item 3 (on `a26434a6` + item 3)
+
+- `tsc --noEmit`: clean.
+- `npm test`: `Test Files 1 failed | 103 passed (104)`, `Tests 899 passed | 25 skipped (924)`
+  (895 before + 4 new P-16 tests). The one failure is `level-audio.test.mjs` (no python/ffmpeg), as above.
+- `npm run e2e`: 13 scripts, all PASS (a11y, audio, bio, buds, companion, embed, feedback, fonts,
+  layout, learn, offline, partners, video). `learn.e2e` step 7 passed in all 4 runs of that script.
+- Not "nothing else running": a vacana-app preview (port 4377) and its e2e runner
+  (`run-e2e-alt.mjs`, `tablet-layout.e2e.mjs`) were active the whole time. I did not stop them. They
+  use another port; the run still passed.
+
 ## Skipped / open questions
 
-1. Item 3 needs `change protected: P-16`.
+1. Item 3 is done on `bulk-10`; it is not on `main`.
+1a. `tech.md` and `product.md` still say "Vacanā and Library" in prose (not in the three files you named).
 2. `level-audio.test.mjs` needs python + ffmpeg on this machine (or a decision on where it runs).
 3. Check in the Operations sheet whether `who` and `app` are stored (see item 4).
 4. All new km strings for the form are `[VERIFY]`; a reviewer should approve them.
