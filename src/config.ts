@@ -56,8 +56,17 @@ export const LIBRARY_BASE_URL: string = trimBase(import.meta.env.VITE_LIBRARY_BA
 /**
  * Feedback destination for the "Send feedback" row in More. EMPTY string = the
  * row is hidden (no link invented). The coordinator sets a mailto: or form URL.
+ * (Unused since bulk-10 item 4: the row opens the in-app form below.)
  */
 export const FEEDBACK_URL: string = '';
+
+/**
+ * bulk-10 item 4: the Operations web app (Apps Script, GET) that stores feedback, the same
+ * endpoint as the Pitaka report form (vacana-app APP-25). Fixed constant from the
+ * coordinator's prompt; `app=learn` tells this app's rows apart.
+ */
+export const FEEDBACK_ENDPOINT =
+  'https://script.google.com/macros/s/AKfycbwp09n9FklQmorERgPSjkF2zJC67Xu9I5pUt8cKGPX_v5l-bV7cG6-uhwjKVhmuut5H/exec' as const;
 
 /**
  * Whether offline listening (media download for offline play) is offered. v1 is

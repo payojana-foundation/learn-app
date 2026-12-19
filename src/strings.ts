@@ -73,6 +73,19 @@ export const STRINGS = {
   APPS: { km: 'កម្មវិធី', en: 'Apps' },
   ABOUT: { km: 'អំពីយើង', en: 'About' },
   FEEDBACK: { km: 'ផ្ដល់មតិ', en: 'Send feedback' },
+  // bulk-10 item 4: feedback form in More (same design as the Pitaka report form, APP-25).
+  // km copied from the coordinator's prompt, all [VERIFY]; en written for this form.
+  FB_TEXT: { km: '[VERIFY] បញ្ហា ឬមតិយោបល់', en: 'Problem or suggestion' },
+  FB_TAB: { km: '[VERIFY] ផ្ទាំង (មិនចាំបាច់)', en: 'Tab (optional)' },
+  FB_TAB_HOME: { km: '[VERIFY] ទំព័រដើម', en: 'Home' },
+  FB_TAB_SEARCH: { km: '[VERIFY] ស្វែងរក', en: 'Search' },
+  FB_TAB_MY: { km: '[VERIFY] ការសិក្សារបស់ខ្ញុំ', en: 'My Learning' },
+  FB_TAB_MORE: { km: '[VERIFY] ផ្សេងៗ', en: 'More' },
+  FB_TAB_COURSE: { km: '[VERIFY] ថ្នាក់/មេរៀន', en: 'Course/lesson' },
+  FB_WHO: { km: '[VERIFY] ឈ្មោះ ឬវត្ត (មិនចាំបាច់)', en: 'Name or monastery (optional)' },
+  FB_SEND: { km: '[VERIFY] ផ្ញើ', en: 'Send' },
+  FB_THANKS: { km: '[VERIFY] សូមអរគុណ! យើងបានទទួលមតិរបស់អ្នកហើយ។', en: 'Thank you! We have received your feedback.' },
+  FB_ERROR: { km: '[VERIFY] មិនអាចផ្ញើបាន សូមព្យាយាមម្តងទៀតនៅពេលក្រោយ', en: 'Could not send. Please try again later.' },
   LANGUAGE: { km: 'ភាសា', en: 'Language' },
   FONT_SIZE: { km: 'ទំហំអក្សរ', en: 'Text size' },
   OFFLINE: { km: 'ស្តាប់ពេលគ្មានអ៊ីនធឺណិត', en: 'Offline listening' },
@@ -87,6 +100,8 @@ export const STRINGS = {
   LISTEN: { km: '[VERIFY] ស្ដាប់', en: 'Listen' },
   WATCH: { km: '[VERIFY] មើល', en: 'Watch' },
   VIDEO: { km: '[VERIFY] វីដេអូ', en: 'video' },
+  // bulk-10 item 2: course card audio tag; km from the coordinator's prompt.
+  AUDIO: { km: 'សំឡេង', en: 'audio' },
   MEDIA_MODE: { km: '[VERIFY] ស្ដាប់ ឬ មើល', en: 'Listen or watch' },
   RESULTS: { km: 'លទ្ធផល', en: 'results' },
   NO_TITLE: { km: 'គ្មានចំណងជើង', en: 'no title' },
@@ -104,9 +119,9 @@ export const STRINGS = {
     en: 'These leaves are kept only on this device. Clearing your browser data removes them. Use {exportLabel} to keep a copy.',
   },
   // Bulk 10 partner classes (YouTube). en from docs/specs/kiro-bulk-10-partner-courses.md where
-  // given; every km here is the placeholder "DRAFT – needs reviewer approval" (no Khmer invented).
+  // given. PARTNER_CLASSES km 'ថ្នាក់' from the coordinator's bulk-10 prompt (Dec 2026).
   PARTNERS: { km: 'ថ្នាក់ពីដៃគូ', en: 'Partners' },
-  PARTNER_CLASSES: { km: 'DRAFT – needs reviewer approval', en: 'Partner classes' },
+  PARTNER_CLASSES: { km: 'ថ្នាក់', en: 'Partner classes' },
   PARTNER_LABEL: { km: 'ពី YouTube · ត្រូវការអ៊ីនធឺណិត', en: 'from YouTube, needs internet' },
   PARTNER_PLAY: { km: 'ចាក់ស្តាប់', en: 'Play the class' },
   PARTNER_STARTED: { km: 'បានចាប់ផ្តើមរួច', en: 'Started' },

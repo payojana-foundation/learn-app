@@ -14,6 +14,7 @@ import { num, time, esc, cleanForSearch, displayTitle } from '../format';
 import type { Catalog, CatalogCourse, Course, Lesson, Teacher } from '../data/catalog';
 import type { LessonProgress } from '../db';
 import { guideLineHtml, branchPanelHtml, leafMarkHtml, type CompanionCtx } from './companion';
+import { feedbackHtml } from './feedback';
 
 /** Lesson page media mode (P-14, 15 Nov): Listen (default) or Watch (R2 video). */
 export type MediaMode = 'listen' | 'watch';
@@ -49,10 +50,9 @@ function teacherName(teacher: Teacher | undefined, lang: Lang): string {
 export function courseCard(c: CatalogCourse, teacher: Teacher | undefined, progress: ProgressMap, lang: Lang, mark = ''): string {
   const p = pctOf(progress, c);
   const hasA = c.media_kinds.includes('r2');
-  const isR2 = c.media_kinds.includes('r2');
   return `<button class="card" data-nav="course" data-id="${c.id}"><span class="t">${mark}${esc(courseTitle(c, lang))}</span>
   <span class="muted small">${teacherName(teacher, lang)}</span>
-  <span class="meta"><span>${num(c.lesson_count, lang)} ${t('LESSONS', lang)}</span>${hasA ? '<span>♪ audio</span>' : ''}${isR2 ? '<span>R2</span>' : ''}${c.has_video ? `<span class="vmark">▶ ${t('VIDEO', lang)}</span>` : ''}${c.ongoing ? `<span class="ongoing">${t('ONGOING', lang)}</span>` : ''}</span>
+  <span class="meta"><span>${num(c.lesson_count, lang)} ${t('LESSONS', lang)}</span>${hasA ? `<span>♪ ${t('AUDIO', lang)}</span>` : ''}${c.has_video ? `<span class="vmark">▶ ${t('VIDEO', lang)}</span>` : ''}${c.ongoing ? `<span class="ongoing">${t('ONGOING', lang)}</span>` : ''}</span>
   ${p ? `<span class="pbar"><i style="width:${p}%"></i></span><span class="meta">${num(p, lang)}% ${t('DONE', lang)}</span>` : ''}</button>`;
 }
 
@@ -360,6 +360,7 @@ export function moreView(lang: Lang, fontSize: FontSize = '1'): string {
   <div><span>${t('LANGUAGE', lang)}</span><span class="lang" role="group"><button data-setlang="km" aria-pressed="${lang === 'km'}">ខ្មែរ</button><button data-setlang="en" aria-pressed="${lang === 'en'}">EN</button></span></div>
   <div><span>${t('FONT_SIZE', lang)}</span><span class="lang fsz" role="group" aria-label="${t('FONT_SIZE', lang)}">${FONT_SIZES.map((s) => `<button data-setfontsize="${s}" aria-pressed="${fontSize === s}" aria-label="${s}">A</button>`).join('')}</span></div>
   <div><span>${t('OFFLINE', lang)}</span><span class="muted small">${lang === 'km' ? 'v1៖ ស្ទ្រីមតែប៉ុណ្ណោះ' : 'v1: streaming only'}</span></div></div></section>
+  ${feedbackHtml(lang)}
   <p class="muted small rights">${esc(t('RIGHTS', lang))}</p>
   <div id="shell-version"></div>`;
 }

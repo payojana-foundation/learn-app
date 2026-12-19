@@ -53,6 +53,8 @@ import {
 } from './db';
 import { buildKpFrame, ensureKpHelper } from './ui/kp';
 import { renderVersionLabel } from './version-label';
+import { versionLabel } from './version';
+import { submitFeedback } from './ui/feedback';
 import { createPlayer, setMediaMetadata, mediaUrl, SPEEDS, SLEEP_OPTIONS, type PlayerHandle } from './audio/player';
 import * as V from './ui/views';
 import * as P from './ui/partners';
@@ -765,6 +767,17 @@ function wireEvents(): void {
       if (panel) panel.hidden = !open;
       return;
     }
+    if (d.feedbackToggle != null) {
+      // bulk-10 item 4: open / close the feedback form in place.
+      const open = el.getAttribute('aria-expanded') !== 'true';
+      el.setAttribute('aria-expanded', String(open));
+      const arrow = el.querySelector('[data-arrow]');
+      if (arrow) arrow.textContent = open ? '▾' : '▸';
+      const form = document.getElementById('feedback-form');
+      if (form) form.hidden = !open;
+      if (open) form?.querySelector<HTMLTextAreaElement>('textarea')?.focus();
+      return;
+    }
     if (d.kpPlay != null && state.route.name === 'partnerClass') {
       const id = state.route.classId;
       stopR2();
@@ -802,6 +815,10 @@ function wireEvents(): void {
     if (!form) return;
     e.preventDefault();
     const kind = form.dataset.form;
+    if (kind === 'feedback') {
+      void submitFeedback(form, state.lang, versionLabel());
+      return;
+    }
     if (kind === 'home-search' || kind === 'search') {
       const q = (form.querySelector('input[name="q"]') as HTMLInputElement)?.value ?? '';
       navigate({ name: 'search', q });
