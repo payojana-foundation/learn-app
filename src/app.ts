@@ -371,8 +371,8 @@ async function render(): Promise<void> {
     html = await renderSearch(route.q);
   } else if (route.name === 'my') {
     html = await renderMy(savedIds);
-  } else if (route.name === 'more') {
-    html = V.moreView(state.lang, currentFontSize());
+  } else if (route.name === 'more' || route.name === 'feedback') {
+    html = V.moreView(state.lang, currentFontSize(), undefined, route.name === 'feedback');
   } else {
     html = V.notFoundView(state.lang);
   }
@@ -380,7 +380,13 @@ async function render(): Promise<void> {
   main.innerHTML = html;
   attachVideo();
   renderTabbar();
-  if (route.name === 'more') {
+  if (route.name === 'feedback') {
+    // LEARN-FB-1: bring the open form fully into view between the sticky header and the
+    // fixed dock (tab bar); the text box is not focused. Again after fonts settle the layout.
+    scrollFeedbackIntoView();
+    void document.fonts?.ready.then(() => { if (state.route.name === 'feedback') scrollFeedbackIntoView(); });
+  }
+  if (route.name === 'more' || route.name === 'feedback') {
     const host = document.getElementById('shell-version');
     if (host) renderVersionLabel(host);
   }
@@ -391,6 +397,19 @@ async function render(): Promise<void> {
     if (k) mountKp(k);
   }
   renderMini();
+}
+
+/** LEARN-FB-1: scroll so the whole feedback form sits above the dock and below the header. */
+function scrollFeedbackIntoView(): void {
+  const form = document.getElementById('feedback-form');
+  if (!form) return;
+  const gap = 8;
+  const r = form.getBoundingClientRect();
+  const dockTop = document.querySelector('.dock')?.getBoundingClientRect().top ?? window.innerHeight;
+  const headBottom = document.getElementById('app-header')?.getBoundingClientRect().bottom ?? 0;
+  let dy = r.bottom + gap - dockTop; // > 0: the form ends behind the dock
+  if (r.top - dy < headBottom + gap) dy = r.top - headBottom - gap; // never push its top under the header
+  window.scrollBy(0, dy);
 }
 
 async function renderSearch(q: string): Promise<string> {

@@ -41,3 +41,16 @@ describe('tabForRoute', () => {
     expect(tabForRoute({ name: 'my' })).toBe('my');
   });
 });
+
+describe('/feedback route (LEARN-FB-1)', () => {
+  it('parses to feedback, round-trips, maps to the More tab', () => {
+    expect(parseRoute('/feedback', '')).toEqual({ name: 'feedback' });
+    expect(parseRoute('/feedback', '?lang=en')).toEqual({ name: 'feedback' });
+    expect(routePath({ name: 'feedback' })).toBe('/feedback');
+    expect(tabForRoute({ name: 'feedback' })).toBe('more');
+  });
+  it('/more is unchanged', () => {
+    expect(parseRoute('/more', '')).toEqual({ name: 'more' });
+    expect(tabForRoute({ name: 'more' })).toBe('more');
+  });
+});

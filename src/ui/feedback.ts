@@ -40,10 +40,10 @@ export async function sendFeedback(url: string, fetchFn: typeof fetch = fetch): 
 }
 
 /** The «ផ្ដល់មតិ» row and its form (closed). Labels are visible placeholders and aria-labels. */
-export function feedbackHtml(lang: Lang): string {
+export function feedbackHtml(lang: Lang, open = false): string {
   const opts = TABS.map((k) => `<option value="${esc(t(k, lang))}">${esc(t(k, lang))}</option>`).join('');
-  return `<section><div class="list"><button type="button" data-feedback-toggle aria-expanded="false" aria-controls="feedback-form"><span>${t('FEEDBACK', lang)}</span><span data-arrow aria-hidden="true">▸</span></button></div>
-  <form id="feedback-form" class="fb stack" data-form="feedback" novalidate hidden>
+  return `<section><div class="list"><button type="button" data-feedback-toggle aria-expanded="${open}" aria-controls="feedback-form"><span>${t('FEEDBACK', lang)}</span><span data-arrow aria-hidden="true">${open ? '▾' : '▸'}</span></button></div>
+  <form id="feedback-form" class="fb stack" data-form="feedback" novalidate${open ? '' : ' hidden'}>
   <textarea name="report" rows="4" maxlength="${FEEDBACK_MAX}" aria-label="${esc(t('FB_TEXT', lang))}" placeholder="${esc(t('FB_TEXT', lang))}"></textarea>
   <select name="tab" aria-label="${esc(t('FB_TAB', lang))}"><option value="">${esc(t('FB_TAB', lang))}</option>${opts}</select>
   <input type="text" name="who" maxlength="${FEEDBACK_WHO_MAX}" autocomplete="off" aria-label="${esc(t('FB_WHO', lang))}" placeholder="${esc(t('FB_WHO', lang))}">
