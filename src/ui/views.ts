@@ -367,7 +367,7 @@ export function appsRowsHtml(lang: Lang, libraryPublic: boolean = LIBRARY_PUBLIC
   return rows.join('');
 }
 
-export function moreView(lang: Lang, fontSize: FontSize = '1', libraryPublic: boolean = LIBRARY_PUBLIC): string {
+export function moreView(lang: Lang, fontSize: FontSize = '1', libraryPublic: boolean = LIBRARY_PUBLIC, feedbackOpen = false): string {
   return `<h1>${t('TAB_MORE', lang)}</h1>
   <section style="margin-top:14px"><div class="sechead"><h2>${t('APPS', lang)}</h2></div><div class="list">${appsRowsHtml(lang, libraryPublic)}</div></section>
   <section><div class="sechead"><h2>${t('TAB_MY', lang)}</h2></div><div class="list">
@@ -377,7 +377,7 @@ export function moreView(lang: Lang, fontSize: FontSize = '1', libraryPublic: bo
   <div><span>${t('LANGUAGE', lang)}</span><span class="lang" role="group"><button data-setlang="km" aria-pressed="${lang === 'km'}">ខ្មែរ</button><button data-setlang="en" aria-pressed="${lang === 'en'}">EN</button></span></div>
   <div><span>${t('FONT_SIZE', lang)}</span><span class="lang fsz" role="group" aria-label="${t('FONT_SIZE', lang)}">${FONT_SIZES.map((s) => `<button data-setfontsize="${s}" aria-pressed="${fontSize === s}" aria-label="${s}">A</button>`).join('')}</span></div>
   <div><span>${t('OFFLINE', lang)}</span><span class="muted small">${lang === 'km' ? 'v1៖ ស្ទ្រីមតែប៉ុណ្ណោះ' : 'v1: streaming only'}</span></div></div></section>
-  ${feedbackHtml(lang)}
+  ${feedbackHtml(lang, feedbackOpen)}
   <p class="muted small rights">${esc(t('RIGHTS', lang))}</p>
   <div id="shell-version"></div>`;
 }

@@ -57,7 +57,7 @@ Contract tests for these lines live in `src/contracts/__tests__/`.
 ## Screens and navigation (P4)
 
 - **P-07** Routing is over REAL paths (History API), parsed from
-  `location.pathname`: `/`, `/search?q=`, `/my`, `/more`, `/courses/<id>`,
+  `location.pathname`: `/`, `/search?q=`, `/my`, `/more`, `/feedback`, `/courses/<id>`,
   `/courses/<id>/<lessonId>`, `/teachers`, `/teachers/<slug>`. Legacy website
   params on `/courses/` still work: `?q=` → search, `?teacher=` → teacher.
   `?topic=` → home with the chip pre-selected ONLY when at least one course in
@@ -69,12 +69,17 @@ Contract tests for these lines live in `src/contracts/__tests__/`.
   only for a partner with at least one served class, a class page only for a served class
   of that partner; with no partner data (partners switch off) all three show "not found";
   they map to the Home tab.
+  `/feedback` (LEARN-FB-1) is a real route: the More screen with the «ផ្ដល់មតិ» form
+  already open and scrolled fully into view between the header and the tab bar, the text
+  box NOT focused, the More tab active; `/more` keeps the form collapsed.
   `parseRoute`, `src/router.ts`; `homeView`, `src/ui/views.ts`; `loadBase`,
-  `startApp`, `src/app.ts`; `src/ui/partners.ts`. Contract: `src/ui/views.lesson.test.ts`
+  `startApp`, `scrollFeedbackIntoView`, `src/app.ts`; `src/ui/partners.ts`;
+  `feedbackHtml`, `src/ui/feedback.ts`. Contract: `src/ui/views.lesson.test.ts`
   "topic chips", `src/contracts/__tests__/partner-ui.contract.test.ts` "P-07 partner routes",
-  `e2e/partners.e2e.mjs`.
+  `src/contracts/__tests__/feedback-route.contract.test.ts` "P-07 /feedback route",
+  `e2e/partners.e2e.mjs`, `e2e/feedback-link.e2e.mjs`.
   [from part P4; changed in bulk 09, change protected: P-07; partner routes bulk 10 P3,
-  change protected: P-07]
+  change protected: P-07; /feedback LEARN-FB-1 21 Dec, coordinator, change protected: P-07]
 - **P-08** The lesson URL uses the lesson **id**, not the num:
   `/courses/<id>/<lessonId>` (duplicate nums share a num but have distinct ids,
   P3 "b"). `routePath`, `src/router.ts`; progress/history/notes key on lesson

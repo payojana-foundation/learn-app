@@ -6,6 +6,7 @@
  *   /search?q=…               search
  *   /my                       My Learning
  *   /more                     More
+ *   /feedback                 More with the feedback form already open
  *   /courses/<id>             course page
  *   /courses/<id>/<lessonId>  lesson page
  *   /teachers                 teachers index
@@ -26,6 +27,7 @@ export type Route =
   | { name: 'search'; q: string }
   | { name: 'my' }
   | { name: 'more' }
+  | { name: 'feedback' }
   | { name: 'teachers' }
   | { name: 'teacher'; slug: string }
   | { name: 'course'; id: string; topic?: string }
@@ -48,6 +50,8 @@ export function parseRoute(pathname: string, search: string): Route {
       return { name: 'my' };
     case 'more':
       return { name: 'more' };
+    case 'feedback':
+      return parts.length === 1 ? { name: 'feedback' } : { name: 'notfound' };
     case 'teachers':
       return parts[1] ? { name: 'teacher', slug: decodeURIComponent(parts[1]) } : { name: 'teachers' };
     case 'partners':
@@ -83,6 +87,8 @@ export function routePath(route: Route): string {
       return '/my';
     case 'more':
       return '/more';
+    case 'feedback':
+      return '/feedback';
     case 'teachers':
       return '/teachers';
     case 'teacher':
@@ -106,6 +112,6 @@ export function routePath(route: Route): string {
 export function tabForRoute(route: Route): 'home' | 'search' | 'my' | 'more' {
   if (route.name === 'search') return 'search';
   if (route.name === 'my') return 'my';
-  if (route.name === 'more') return 'more';
+  if (route.name === 'more' || route.name === 'feedback') return 'more';
   return 'home'; // home, course, lesson, teacher(s), partner(s), partner class, notfound
 }
