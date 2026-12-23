@@ -267,7 +267,7 @@ export function searchView(
   if (cq) {
     const hl = (s: string): string => {
       const i = cleanForSearch(s).indexOf(cq);
-      return i < 0 ? esc(s) : esc(s.slice(0, i)) + '<mark>' + esc(s.slice(i, i + cq.length)) + '</mark>' + esc(s.slice(i + cq.length));
+      return i < 0 ? '<span>' + esc(s) + '</span>' : '<span>' + esc(s.slice(0, i)) + '<mark>' + esc(s.slice(i, i + cq.length)) + '</mark>' + esc(s.slice(i + cq.length)) + '</span>';
     };
     const total = courseBundles.length + teachers.length + lessonHits.length + partner.count;
     body = total
