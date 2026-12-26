@@ -124,7 +124,7 @@
     "yt-pl-PLc4-VLHiWcRvNFYBl35lSgAKhkUXKa_CQ": {
       "file": "partners/yt-pl-PLc4-VLHiWcRvNFYBl35lSgAKhkUXKa_CQ.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "51689540e26191e3bb80be6967496b92b00d5abfc8f2477a6cd9c5f600a72267"
+      "sha256": "6c3c127eba12a9aa3db4489499ec7335ba6dfaae1eb89cfd1173dee69fb58bc2"
     },
     "yt-pl-PLc4-VLHiWcRt-ic-nozz0YfOhQ9ZP0HH-": {
       "file": "partners/yt-pl-PLc4-VLHiWcRt-ic-nozz0YfOhQ9ZP0HH-.json",
@@ -554,7 +554,7 @@
     "catalog": {
       "file": "catalog.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "62f3f3b306b38a6904933df295930183a2f3e413bbd661e318d78d838e2599f7"
+      "sha256": "7a6fcb62e7d5c016ff357331393e1eb8e091a2ae48dc1a6228b792289f51d8cc"
     },
     "teachers": {
       "file": "teachers.json",
