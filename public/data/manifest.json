@@ -44,17 +44,17 @@
     "yt-pl-PLVvR8VVJUXc4": {
       "file": "partners/yt-pl-PLVvR8VVJUXc4.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "209fcc1a8211aa21b440fef226ecdc0d733381fe65390caa41e8c06c3e23df12"
+      "sha256": "e11ca6b66538d9effd2ee38e47de47a86c49fce35e4df93c9f121916746b3f1c"
     },
     "yt-pl-PLFovdIRaMh1s": {
       "file": "partners/yt-pl-PLFovdIRaMh1s.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "732305fe273339ea1ba92ea3c1a093fb8ac6d6ad87f526b8863b4045742e1121"
+      "sha256": "06aca3361cf99df0619f8c6d4e1d4d85590eb506730f3645507460764df9b56a"
     },
     "yt-pl-PLXXDdk8UVV30": {
       "file": "partners/yt-pl-PLXXDdk8UVV30.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "6205ab0569a0d3d7fb1fb327f6f679ebf5aa2df08d1be7320fe122f91d15fcdb"
+      "sha256": "fcd15a27d619711e9cf27f26123620eea22c11c9fa09bcc97aef9dbb85841506"
     },
     "yt-pl-PLc4-VLHiWcRvyyt9g6vO2ud4ppXU6EaGf": {
       "file": "partners/yt-pl-PLc4-VLHiWcRvyyt9g6vO2ud4ppXU6EaGf.json",
@@ -554,7 +554,7 @@
     "catalog": {
       "file": "catalog.json",
       "updated": "2026-11-25T12:51:59.000Z",
-      "sha256": "c44171d7a0cc0535f520dda1921424a6c04046be4609358f98c6e53b4606f3e9"
+      "sha256": "93266b64905a03472c9619294752020b0a57a9a3d0f1608160007154c32b9009"
     },
     "teachers": {
       "file": "teachers.json",
